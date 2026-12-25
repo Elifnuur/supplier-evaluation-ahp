@@ -1,0 +1,2021 @@
+﻿Criterion,Weight,Supplier,Score
+Fiyat tasarrufu,0.0,Alpha_Inc,0.8997159183173035
+Fiyat tasarrufu,0.0,Epsilon_Group,0.827127203478319
+Fiyat tasarrufu,0.0,Gamma_Co,0.7333172536944548
+Fiyat tasarrufu,0.0,Beta_Supplies,0.30007966260734786
+Fiyat tasarrufu,0.0,Delta_Logistics,0.09438500013619922
+Fiyat tasarrufu,0.01,Alpha_Inc,0.8966131239073767
+Fiyat tasarrufu,0.01,Epsilon_Group,0.821132468216568
+Fiyat tasarrufu,0.01,Gamma_Co,0.7259840811575101
+Fiyat tasarrufu,0.01,Beta_Supplies,0.30707886598127443
+Fiyat tasarrufu,0.01,Delta_Logistics,0.09379931415758357
+Fiyat tasarrufu,0.02,Alpha_Inc,0.8935103294974502
+Fiyat tasarrufu,0.02,Epsilon_Group,0.8151377329548171
+Fiyat tasarrufu,0.02,Gamma_Co,0.7186509086205656
+Fiyat tasarrufu,0.02,Beta_Supplies,0.31407806935520094
+Fiyat tasarrufu,0.02,Delta_Logistics,0.09321362817896794
+Fiyat tasarrufu,0.03,Alpha_Inc,0.8904075350875237
+Fiyat tasarrufu,0.03,Epsilon_Group,0.8091429976930662
+Fiyat tasarrufu,0.03,Gamma_Co,0.711317736083621
+Fiyat tasarrufu,0.03,Beta_Supplies,0.32107727272912745
+Fiyat tasarrufu,0.03,Delta_Logistics,0.0926279422003523
+Fiyat tasarrufu,0.04,Alpha_Inc,0.887304740677597
+Fiyat tasarrufu,0.04,Epsilon_Group,0.8031482624313153
+Fiyat tasarrufu,0.04,Gamma_Co,0.7039845635466765
+Fiyat tasarrufu,0.04,Beta_Supplies,0.328076476103054
+Fiyat tasarrufu,0.04,Delta_Logistics,0.09204225622173669
+Fiyat tasarrufu,0.05,Alpha_Inc,0.8842019462676705
+Fiyat tasarrufu,0.05,Epsilon_Group,0.7971535271695642
+Fiyat tasarrufu,0.05,Gamma_Co,0.696651391009732
+Fiyat tasarrufu,0.05,Beta_Supplies,0.33507567947698047
+Fiyat tasarrufu,0.05,Delta_Logistics,0.09145657024312104
+Fiyat tasarrufu,0.06,Alpha_Inc,0.8810991518577438
+Fiyat tasarrufu,0.06,Epsilon_Group,0.7911587919078134
+Fiyat tasarrufu,0.06,Gamma_Co,0.6893182184727874
+Fiyat tasarrufu,0.06,Beta_Supplies,0.342074882850907
+Fiyat tasarrufu,0.06,Delta_Logistics,0.0908708842645054
+Fiyat tasarrufu,0.07,Alpha_Inc,0.8779963574478172
+Fiyat tasarrufu,0.07,Epsilon_Group,0.7851640566460625
+Fiyat tasarrufu,0.07,Gamma_Co,0.6819850459358429
+Fiyat tasarrufu,0.07,Beta_Supplies,0.3490740862248335
+Fiyat tasarrufu,0.07,Delta_Logistics,0.09028519828588975
+Fiyat tasarrufu,0.08,Alpha_Inc,0.8748935630378907
+Fiyat tasarrufu,0.08,Epsilon_Group,0.7791693213843115
+Fiyat tasarrufu,0.08,Gamma_Co,0.6746518733988983
+Fiyat tasarrufu,0.08,Beta_Supplies,0.35607328959876006
+Fiyat tasarrufu,0.08,Delta_Logistics,0.08969951230727413
+Fiyat tasarrufu,0.09,Alpha_Inc,0.8717907686279641
+Fiyat tasarrufu,0.09,Epsilon_Group,0.7731745861225606
+Fiyat tasarrufu,0.09,Gamma_Co,0.6673187008619539
+Fiyat tasarrufu,0.09,Beta_Supplies,0.3630724929726866
+Fiyat tasarrufu,0.09,Delta_Logistics,0.0891138263286585
+Fiyat tasarrufu,0.1,Alpha_Inc,0.8686879742180375
+Fiyat tasarrufu,0.1,Epsilon_Group,0.7671798508608096
+Fiyat tasarrufu,0.1,Gamma_Co,0.6599855283250092
+Fiyat tasarrufu,0.1,Beta_Supplies,0.3700716963466132
+Fiyat tasarrufu,0.1,Delta_Logistics,0.08852814035004287
+Fiyat tasarrufu,0.11,Alpha_Inc,0.8655851798081109
+Fiyat tasarrufu,0.11,Epsilon_Group,0.7611851155990588
+Fiyat tasarrufu,0.11,Gamma_Co,0.6526523557880647
+Fiyat tasarrufu,0.11,Beta_Supplies,0.37707089972053964
+Fiyat tasarrufu,0.11,Delta_Logistics,0.08794245437142723
+Fiyat tasarrufu,0.12,Alpha_Inc,0.8624823853981842
+Fiyat tasarrufu,0.12,Epsilon_Group,0.7551903803373079
+Fiyat tasarrufu,0.12,Gamma_Co,0.6453191832511201
+Fiyat tasarrufu,0.12,Beta_Supplies,0.38407010309446615
+Fiyat tasarrufu,0.12,Delta_Logistics,0.08735676839281159
+Fiyat tasarrufu,0.13,Alpha_Inc,0.8593795909882577
+Fiyat tasarrufu,0.13,Epsilon_Group,0.7491956450755568
+Fiyat tasarrufu,0.13,Gamma_Co,0.6379860107141756
+Fiyat tasarrufu,0.13,Beta_Supplies,0.39106930646839266
+Fiyat tasarrufu,0.13,Delta_Logistics,0.08677108241419595
+Fiyat tasarrufu,0.14,Alpha_Inc,0.8562767965783311
+Fiyat tasarrufu,0.14,Epsilon_Group,0.7432009098138059
+Fiyat tasarrufu,0.14,Gamma_Co,0.6306528381772311
+Fiyat tasarrufu,0.14,Beta_Supplies,0.39806850984231923
+Fiyat tasarrufu,0.14,Delta_Logistics,0.08618539643558032
+Fiyat tasarrufu,0.15,Alpha_Inc,0.8531740021684044
+Fiyat tasarrufu,0.15,Epsilon_Group,0.737206174552055
+Fiyat tasarrufu,0.15,Gamma_Co,0.6233196656402865
+Fiyat tasarrufu,0.15,Beta_Supplies,0.4050677132162457
+Fiyat tasarrufu,0.15,Delta_Logistics,0.08559971045696467
+Fiyat tasarrufu,0.16,Alpha_Inc,0.8500712077584778
+Fiyat tasarrufu,0.16,Epsilon_Group,0.731211439290304
+Fiyat tasarrufu,0.16,Gamma_Co,0.615986493103342
+Fiyat tasarrufu,0.16,Beta_Supplies,0.4120669165901722
+Fiyat tasarrufu,0.16,Delta_Logistics,0.08501402447834905
+Fiyat tasarrufu,0.17,Alpha_Inc,0.8469684133485514
+Fiyat tasarrufu,0.17,Epsilon_Group,0.7252167040285531
+Fiyat tasarrufu,0.17,Gamma_Co,0.6086533205663974
+Fiyat tasarrufu,0.17,Beta_Supplies,0.4190661199640988
+Fiyat tasarrufu,0.17,Delta_Logistics,0.08442833849973343
+Fiyat tasarrufu,0.18,Alpha_Inc,0.8438656189386248
+Fiyat tasarrufu,0.18,Epsilon_Group,0.7192219687668021
+Fiyat tasarrufu,0.18,Gamma_Co,0.6013201480294529
+Fiyat tasarrufu,0.18,Beta_Supplies,0.42606532333802527
+Fiyat tasarrufu,0.18,Delta_Logistics,0.08384265252111779
+Fiyat tasarrufu,0.19,Alpha_Inc,0.8407628245286982
+Fiyat tasarrufu,0.19,Epsilon_Group,0.7132272335050512
+Fiyat tasarrufu,0.19,Gamma_Co,0.5939869754925083
+Fiyat tasarrufu,0.19,Beta_Supplies,0.43306452671195184
+Fiyat tasarrufu,0.19,Delta_Logistics,0.08325696654250214
+Fiyat tasarrufu,0.2,Alpha_Inc,0.8376600301187715
+Fiyat tasarrufu,0.2,Epsilon_Group,0.7072324982433003
+Fiyat tasarrufu,0.2,Gamma_Co,0.5866538029555638
+Fiyat tasarrufu,0.2,Beta_Supplies,0.4400637300858784
+Fiyat tasarrufu,0.2,Delta_Logistics,0.0826712805638865
+Fiyat tasarrufu,0.21,Alpha_Inc,0.834557235708845
+Fiyat tasarrufu,0.21,Epsilon_Group,0.7012377629815494
+Fiyat tasarrufu,0.21,Gamma_Co,0.5793206304186193
+Fiyat tasarrufu,0.21,Beta_Supplies,0.44706293345980486
+Fiyat tasarrufu,0.21,Delta_Logistics,0.08208559458527087
+Fiyat tasarrufu,0.22,Alpha_Inc,0.8314544412989184
+Fiyat tasarrufu,0.22,Epsilon_Group,0.6952430277197985
+Fiyat tasarrufu,0.22,Gamma_Co,0.5719874578816747
+Fiyat tasarrufu,0.22,Beta_Supplies,0.45406213683373137
+Fiyat tasarrufu,0.22,Delta_Logistics,0.08149990860665524
+Fiyat tasarrufu,0.23,Alpha_Inc,0.8283516468889918
+Fiyat tasarrufu,0.23,Epsilon_Group,0.6892482924580475
+Fiyat tasarrufu,0.23,Gamma_Co,0.5646542853447302
+Fiyat tasarrufu,0.23,Beta_Supplies,0.4610613402076579
+Fiyat tasarrufu,0.23,Delta_Logistics,0.0809142226280396
+Fiyat tasarrufu,0.24,Alpha_Inc,0.8252488524790652
+Fiyat tasarrufu,0.24,Epsilon_Group,0.6832535571962965
+Fiyat tasarrufu,0.24,Gamma_Co,0.5573211128077856
+Fiyat tasarrufu,0.24,Beta_Supplies,0.4680605435815844
+Fiyat tasarrufu,0.24,Delta_Logistics,0.08032853664942396
+Fiyat tasarrufu,0.25,Alpha_Inc,0.8221460580691387
+Fiyat tasarrufu,0.25,Epsilon_Group,0.6772588219345456
+Fiyat tasarrufu,0.25,Gamma_Co,0.5499879402708411
+Fiyat tasarrufu,0.25,Beta_Supplies,0.47505974695551095
+Fiyat tasarrufu,0.25,Delta_Logistics,0.07974285067080833
+Fiyat tasarrufu,0.26,Alpha_Inc,0.819043263659212
+Fiyat tasarrufu,0.26,Epsilon_Group,0.6712640866727947
+Fiyat tasarrufu,0.26,Gamma_Co,0.5426547677338965
+Fiyat tasarrufu,0.26,Beta_Supplies,0.4820589503294374
+Fiyat tasarrufu,0.26,Delta_Logistics,0.0791571646921927
+Fiyat tasarrufu,0.27,Alpha_Inc,0.8159404692492853
+Fiyat tasarrufu,0.27,Epsilon_Group,0.6652693514110436
+Fiyat tasarrufu,0.27,Gamma_Co,0.5353215951969519
+Fiyat tasarrufu,0.27,Beta_Supplies,0.489058153703364
+Fiyat tasarrufu,0.27,Delta_Logistics,0.07857147871357706
+Fiyat tasarrufu,0.28,Alpha_Inc,0.8128376748393588
+Fiyat tasarrufu,0.28,Epsilon_Group,0.6592746161492927
+Fiyat tasarrufu,0.28,Gamma_Co,0.5279884226600073
+Fiyat tasarrufu,0.28,Beta_Supplies,0.4960573570772905
+Fiyat tasarrufu,0.28,Delta_Logistics,0.07798579273496141
+Fiyat tasarrufu,0.29,Alpha_Inc,0.8097348804294322
+Fiyat tasarrufu,0.29,Epsilon_Group,0.6532798808875417
+Fiyat tasarrufu,0.29,Gamma_Co,0.5206552501230628
+Fiyat tasarrufu,0.29,Beta_Supplies,0.5030565604512169
+Fiyat tasarrufu,0.29,Delta_Logistics,0.07740010675634579
+Fiyat tasarrufu,0.3,Alpha_Inc,0.8066320860195055
+Fiyat tasarrufu,0.3,Epsilon_Group,0.6472851456257909
+Fiyat tasarrufu,0.3,Gamma_Co,0.5133220775861183
+Fiyat tasarrufu,0.3,Beta_Supplies,0.5100557638251435
+Fiyat tasarrufu,0.3,Delta_Logistics,0.07681442077773015
+Fiyat tasarrufu,0.31,Alpha_Inc,0.803529291609579
+Fiyat tasarrufu,0.31,Epsilon_Group,0.64129041036404
+Fiyat tasarrufu,0.31,Gamma_Co,0.5059889050491737
+Fiyat tasarrufu,0.31,Beta_Supplies,0.5170549671990701
+Fiyat tasarrufu,0.31,Delta_Logistics,0.07622873479911452
+Fiyat tasarrufu,0.32,Alpha_Inc,0.8004264971996525
+Fiyat tasarrufu,0.32,Epsilon_Group,0.635295675102289
+Fiyat tasarrufu,0.32,Gamma_Co,0.4986557325122293
+Fiyat tasarrufu,0.32,Beta_Supplies,0.5240541705729966
+Fiyat tasarrufu,0.32,Delta_Logistics,0.07564304882049888
+Fiyat tasarrufu,0.33,Alpha_Inc,0.7973237027897259
+Fiyat tasarrufu,0.33,Epsilon_Group,0.6293009398405381
+Fiyat tasarrufu,0.33,Gamma_Co,0.49132255997528473
+Fiyat tasarrufu,0.33,Beta_Supplies,0.5310533739469231
+Fiyat tasarrufu,0.33,Delta_Logistics,0.07505736284188325
+Fiyat tasarrufu,0.34,Alpha_Inc,0.7942209083797992
+Fiyat tasarrufu,0.34,Epsilon_Group,0.6233062045787872
+Fiyat tasarrufu,0.34,Gamma_Co,0.48398938743834014
+Fiyat tasarrufu,0.34,Beta_Supplies,0.5380525773208497
+Fiyat tasarrufu,0.34,Delta_Logistics,0.0744716768632676
+Fiyat tasarrufu,0.35,Alpha_Inc,0.7911181139698726
+Fiyat tasarrufu,0.35,Epsilon_Group,0.6173114693170362
+Fiyat tasarrufu,0.35,Gamma_Co,0.4766562149013956
+Fiyat tasarrufu,0.35,Beta_Supplies,0.5450517806947761
+Fiyat tasarrufu,0.35,Delta_Logistics,0.07388599088465198
+Fiyat tasarrufu,0.36,Alpha_Inc,0.788015319559946
+Fiyat tasarrufu,0.36,Epsilon_Group,0.6113167340552853
+Fiyat tasarrufu,0.36,Gamma_Co,0.46932304236445105
+Fiyat tasarrufu,0.36,Beta_Supplies,0.5520509840687027
+Fiyat tasarrufu,0.36,Delta_Logistics,0.07330030490603634
+Fiyat tasarrufu,0.37,Alpha_Inc,0.7849125251500194
+Fiyat tasarrufu,0.37,Epsilon_Group,0.6053219987935342
+Fiyat tasarrufu,0.37,Gamma_Co,0.4619898698275065
+Fiyat tasarrufu,0.37,Beta_Supplies,0.5590501874426291
+Fiyat tasarrufu,0.37,Delta_Logistics,0.0727146189274207
+Fiyat tasarrufu,0.38,Alpha_Inc,0.7818097307400929
+Fiyat tasarrufu,0.38,Epsilon_Group,0.5993272635317833
+Fiyat tasarrufu,0.38,Gamma_Co,0.4546566972905619
+Fiyat tasarrufu,0.38,Beta_Supplies,0.5660493908165557
+Fiyat tasarrufu,0.38,Delta_Logistics,0.07212893294880507
+Fiyat tasarrufu,0.39,Alpha_Inc,0.7787069363301664
+Fiyat tasarrufu,0.39,Epsilon_Group,0.5933325282700324
+Fiyat tasarrufu,0.39,Gamma_Co,0.4473235247536174
+Fiyat tasarrufu,0.39,Beta_Supplies,0.5730485941904822
+Fiyat tasarrufu,0.39,Delta_Logistics,0.07154324697018943
+Fiyat tasarrufu,0.4,Alpha_Inc,0.7756041419202396
+Fiyat tasarrufu,0.4,Epsilon_Group,0.5873377930082815
+Fiyat tasarrufu,0.4,Gamma_Co,0.4399903522166728
+Fiyat tasarrufu,0.4,Beta_Supplies,0.5800477975644087
+Fiyat tasarrufu,0.4,Delta_Logistics,0.07095756099157378
+Fiyat tasarrufu,0.41,Alpha_Inc,0.7725013475103131
+Fiyat tasarrufu,0.41,Epsilon_Group,0.5813430577465306
+Fiyat tasarrufu,0.41,Gamma_Co,0.43265717967972833
+Fiyat tasarrufu,0.41,Beta_Supplies,0.5870470009383353
+Fiyat tasarrufu,0.41,Delta_Logistics,0.07037187501295816
+Fiyat tasarrufu,0.42,Alpha_Inc,0.7693985531003866
+Fiyat tasarrufu,0.42,Epsilon_Group,0.5753483224847797
+Fiyat tasarrufu,0.42,Gamma_Co,0.4253240071427838
+Fiyat tasarrufu,0.42,Beta_Supplies,0.5940462043122618
+Fiyat tasarrufu,0.42,Delta_Logistics,0.06978618903434253
+Fiyat tasarrufu,0.43,Alpha_Inc,0.76629575869046
+Fiyat tasarrufu,0.43,Epsilon_Group,0.5693535872230288
+Fiyat tasarrufu,0.43,Gamma_Co,0.4179908346058393
+Fiyat tasarrufu,0.43,Beta_Supplies,0.6010454076861883
+Fiyat tasarrufu,0.43,Delta_Logistics,0.06920050305572689
+Fiyat tasarrufu,0.44,Alpha_Inc,0.7631929642805333
+Fiyat tasarrufu,0.44,Epsilon_Group,0.5633588519612778
+Fiyat tasarrufu,0.44,Gamma_Co,0.41065766206889465
+Fiyat tasarrufu,0.44,Beta_Supplies,0.6080446110601149
+Fiyat tasarrufu,0.44,Delta_Logistics,0.06861481707711126
+Fiyat tasarrufu,0.45,Alpha_Inc,0.7600901698706068
+Fiyat tasarrufu,0.45,Epsilon_Group,0.5573641166995269
+Fiyat tasarrufu,0.45,Gamma_Co,0.40332448953195016
+Fiyat tasarrufu,0.45,Beta_Supplies,0.6150438144340414
+Fiyat tasarrufu,0.45,Delta_Logistics,0.06802913109849562
+Fiyat tasarrufu,0.46,Alpha_Inc,0.7569873754606801
+Fiyat tasarrufu,0.46,Epsilon_Group,0.5513693814377759
+Fiyat tasarrufu,0.46,Gamma_Co,0.39599131699500556
+Fiyat tasarrufu,0.46,Beta_Supplies,0.6220430178079679
+Fiyat tasarrufu,0.46,Delta_Logistics,0.06744344511987999
+Fiyat tasarrufu,0.47,Alpha_Inc,0.7538845810507535
+Fiyat tasarrufu,0.47,Epsilon_Group,0.5453746461760249
+Fiyat tasarrufu,0.47,Gamma_Co,0.3886581444580611
+Fiyat tasarrufu,0.47,Beta_Supplies,0.6290422211818943
+Fiyat tasarrufu,0.47,Delta_Logistics,0.06685775914126435
+Fiyat tasarrufu,0.48,Alpha_Inc,0.750781786640827
+Fiyat tasarrufu,0.48,Epsilon_Group,0.5393799109142741
+Fiyat tasarrufu,0.48,Gamma_Co,0.3813249719211165
+Fiyat tasarrufu,0.48,Beta_Supplies,0.6360414245558208
+Fiyat tasarrufu,0.48,Delta_Logistics,0.06627207316264871
+Fiyat tasarrufu,0.49,Alpha_Inc,0.7476789922309003
+Fiyat tasarrufu,0.49,Epsilon_Group,0.5333851756525231
+Fiyat tasarrufu,0.49,Gamma_Co,0.37399179938417193
+Fiyat tasarrufu,0.49,Beta_Supplies,0.6430406279297475
+Fiyat tasarrufu,0.49,Delta_Logistics,0.06568638718403308
+Fiyat tasarrufu,0.5,Alpha_Inc,0.7445761978209737
+Fiyat tasarrufu,0.5,Epsilon_Group,0.5273904403907721
+Fiyat tasarrufu,0.5,Gamma_Co,0.3666586268472274
+Fiyat tasarrufu,0.5,Beta_Supplies,0.650039831303674
+Fiyat tasarrufu,0.5,Delta_Logistics,0.06510070120541744
+Fiyat tasarrufu,0.51,Alpha_Inc,0.7414734034110472
+Fiyat tasarrufu,0.51,Epsilon_Group,0.5213957051290211
+Fiyat tasarrufu,0.51,Gamma_Co,0.3593254543102828
+Fiyat tasarrufu,0.51,Beta_Supplies,0.6570390346776005
+Fiyat tasarrufu,0.51,Delta_Logistics,0.06451501522680181
+Fiyat tasarrufu,0.52,Alpha_Inc,0.7383706090011205
+Fiyat tasarrufu,0.52,Epsilon_Group,0.5154009698672702
+Fiyat tasarrufu,0.52,Gamma_Co,0.35199228177333824
+Fiyat tasarrufu,0.52,Beta_Supplies,0.664038238051527
+Fiyat tasarrufu,0.52,Delta_Logistics,0.06392932924818617
+Fiyat tasarrufu,0.53,Alpha_Inc,0.735267814591194
+Fiyat tasarrufu,0.53,Epsilon_Group,0.5094062346055193
+Fiyat tasarrufu,0.53,Gamma_Co,0.3446591092363937
+Fiyat tasarrufu,0.53,Beta_Supplies,0.6710374414254534
+Fiyat tasarrufu,0.53,Delta_Logistics,0.06334364326957054
+Fiyat tasarrufu,0.54,Alpha_Inc,0.7321650201812675
+Fiyat tasarrufu,0.54,Epsilon_Group,0.5034114993437684
+Fiyat tasarrufu,0.54,Gamma_Co,0.33732593669944916
+Fiyat tasarrufu,0.54,Beta_Supplies,0.6780366447993801
+Fiyat tasarrufu,0.54,Delta_Logistics,0.0627579572909549
+Fiyat tasarrufu,0.55,Alpha_Inc,0.7290622257713407
+Fiyat tasarrufu,0.55,Epsilon_Group,0.4974167640820174
+Fiyat tasarrufu,0.55,Gamma_Co,0.3299927641625046
+Fiyat tasarrufu,0.55,Beta_Supplies,0.6850358481733066
+Fiyat tasarrufu,0.55,Delta_Logistics,0.06217227131233927
+Fiyat tasarrufu,0.56,Alpha_Inc,0.7259594313614142
+Fiyat tasarrufu,0.56,Epsilon_Group,0.4914220288202665
+Fiyat tasarrufu,0.56,Gamma_Co,0.32265959162556007
+Fiyat tasarrufu,0.56,Beta_Supplies,0.6920350515472331
+Fiyat tasarrufu,0.56,Delta_Logistics,0.06158658533372362
+Fiyat tasarrufu,0.57,Alpha_Inc,0.7228566369514876
+Fiyat tasarrufu,0.57,Epsilon_Group,0.4854272935585156
+Fiyat tasarrufu,0.57,Gamma_Co,0.31532641908861553
+Fiyat tasarrufu,0.57,Beta_Supplies,0.6990342549211597
+Fiyat tasarrufu,0.57,Delta_Logistics,0.061000899355107996
+Fiyat tasarrufu,0.58,Alpha_Inc,0.7197538425415609
+Fiyat tasarrufu,0.58,Epsilon_Group,0.47943255829676457
+Fiyat tasarrufu,0.58,Gamma_Co,0.307993246551671
+Fiyat tasarrufu,0.58,Beta_Supplies,0.706033458295086
+Fiyat tasarrufu,0.58,Delta_Logistics,0.06041521337649236
+Fiyat tasarrufu,0.59,Alpha_Inc,0.7166510481316345
+Fiyat tasarrufu,0.59,Epsilon_Group,0.47343782303501364
+Fiyat tasarrufu,0.59,Gamma_Co,0.30066007401472644
+Fiyat tasarrufu,0.59,Beta_Supplies,0.7130326616690126
+Fiyat tasarrufu,0.59,Delta_Logistics,0.059829527397876725
+Fiyat tasarrufu,0.6,Alpha_Inc,0.7135482537217078
+Fiyat tasarrufu,0.6,Epsilon_Group,0.4674430877732627
+Fiyat tasarrufu,0.6,Gamma_Co,0.2933269014777819
+Fiyat tasarrufu,0.6,Beta_Supplies,0.7200318650429391
+Fiyat tasarrufu,0.6,Delta_Logistics,0.05924384141926109
+Fiyat tasarrufu,0.61,Alpha_Inc,0.7104454593117812
+Fiyat tasarrufu,0.61,Epsilon_Group,0.46144835251151184
+Fiyat tasarrufu,0.61,Gamma_Co,0.28599372894083736
+Fiyat tasarrufu,0.61,Beta_Supplies,0.7270310684168657
+Fiyat tasarrufu,0.61,Delta_Logistics,0.058658155440645454
+Fiyat tasarrufu,0.62,Alpha_Inc,0.7073426649018547
+Fiyat tasarrufu,0.62,Epsilon_Group,0.45545361724976086
+Fiyat tasarrufu,0.62,Gamma_Co,0.2786605564038928
+Fiyat tasarrufu,0.62,Beta_Supplies,0.7340302717907922
+Fiyat tasarrufu,0.62,Delta_Logistics,0.05807246946202981
+Fiyat tasarrufu,0.63,Alpha_Inc,0.704239870491928
+Fiyat tasarrufu,0.63,Epsilon_Group,0.44945888198800993
+Fiyat tasarrufu,0.63,Gamma_Co,0.27132738386694827
+Fiyat tasarrufu,0.63,Beta_Supplies,0.7410294751647187
+Fiyat tasarrufu,0.63,Delta_Logistics,0.05748678348341418
+Fiyat tasarrufu,0.64,Alpha_Inc,0.7011370760820014
+Fiyat tasarrufu,0.64,Epsilon_Group,0.44346414672625895
+Fiyat tasarrufu,0.64,Gamma_Co,0.26399421133000367
+Fiyat tasarrufu,0.64,Beta_Supplies,0.7480286785386452
+Fiyat tasarrufu,0.64,Delta_Logistics,0.05690109750479854
+Fiyat tasarrufu,0.65,Alpha_Inc,0.6980342816720749
+Fiyat tasarrufu,0.65,Epsilon_Group,0.437469411464508
+Fiyat tasarrufu,0.65,Gamma_Co,0.2566610387930591
+Fiyat tasarrufu,0.65,Beta_Supplies,0.7550278819125719
+Fiyat tasarrufu,0.65,Delta_Logistics,0.05631541152618291
+Fiyat tasarrufu,0.66,Alpha_Inc,0.6949314872621483
+Fiyat tasarrufu,0.66,Epsilon_Group,0.4314746762027571
+Fiyat tasarrufu,0.66,Gamma_Co,0.2493278662561146
+Fiyat tasarrufu,0.66,Beta_Supplies,0.7620270852864983
+Fiyat tasarrufu,0.66,Delta_Logistics,0.05572972554756726
+Fiyat tasarrufu,0.67,Alpha_Inc,0.6918286928522216
+Fiyat tasarrufu,0.67,Epsilon_Group,0.42547994094100616
+Fiyat tasarrufu,0.67,Gamma_Co,0.24199469371917007
+Fiyat tasarrufu,0.67,Beta_Supplies,0.7690262886604249
+Fiyat tasarrufu,0.67,Delta_Logistics,0.055144039568951635
+Fiyat tasarrufu,0.68,Alpha_Inc,0.6887258984422951
+Fiyat tasarrufu,0.68,Epsilon_Group,0.4194852056792552
+Fiyat tasarrufu,0.68,Gamma_Co,0.23466152118222547
+Fiyat tasarrufu,0.68,Beta_Supplies,0.7760254920343512
+Fiyat tasarrufu,0.68,Delta_Logistics,0.05455835359033599
+Fiyat tasarrufu,0.69,Alpha_Inc,0.6856231040323685
+Fiyat tasarrufu,0.69,Epsilon_Group,0.41349047041750436
+Fiyat tasarrufu,0.69,Gamma_Co,0.227328348645281
+Fiyat tasarrufu,0.69,Beta_Supplies,0.7830246954082778
+Fiyat tasarrufu,0.69,Delta_Logistics,0.05397266761172037
+Fiyat tasarrufu,0.7,Alpha_Inc,0.6825203096224419
+Fiyat tasarrufu,0.7,Epsilon_Group,0.4074957351557533
+Fiyat tasarrufu,0.7,Gamma_Co,0.21999517610833644
+Fiyat tasarrufu,0.7,Beta_Supplies,0.7900238987822044
+Fiyat tasarrufu,0.7,Delta_Logistics,0.053386981633104735
+Fiyat tasarrufu,0.71,Alpha_Inc,0.6794175152125153
+Fiyat tasarrufu,0.71,Epsilon_Group,0.40150099989400245
+Fiyat tasarrufu,0.71,Gamma_Co,0.2126620035713919
+Fiyat tasarrufu,0.71,Beta_Supplies,0.7970231021561308
+Fiyat tasarrufu,0.71,Delta_Logistics,0.0528012956544891
+Fiyat tasarrufu,0.72,Alpha_Inc,0.6763147208025888
+Fiyat tasarrufu,0.72,Epsilon_Group,0.3955062646322516
+Fiyat tasarrufu,0.72,Gamma_Co,0.20532883103444735
+Fiyat tasarrufu,0.72,Beta_Supplies,0.8040223055300576
+Fiyat tasarrufu,0.72,Delta_Logistics,0.052215609675873464
+Fiyat tasarrufu,0.73,Alpha_Inc,0.6732119263926621
+Fiyat tasarrufu,0.73,Epsilon_Group,0.38951152937050054
+Fiyat tasarrufu,0.73,Gamma_Co,0.19799565849750278
+Fiyat tasarrufu,0.73,Beta_Supplies,0.811021508903984
+Fiyat tasarrufu,0.73,Delta_Logistics,0.05162992369725783
+Fiyat tasarrufu,0.74,Alpha_Inc,0.6701091319827356
+Fiyat tasarrufu,0.74,Epsilon_Group,0.38351679410874956
+Fiyat tasarrufu,0.74,Gamma_Co,0.19066248596055824
+Fiyat tasarrufu,0.74,Beta_Supplies,0.8180207122779104
+Fiyat tasarrufu,0.74,Delta_Logistics,0.05104423771864219
+Fiyat tasarrufu,0.75,Alpha_Inc,0.6670063375728089
+Fiyat tasarrufu,0.75,Epsilon_Group,0.37752205884699863
+Fiyat tasarrufu,0.75,Gamma_Co,0.1833293134236137
+Fiyat tasarrufu,0.75,Beta_Supplies,0.825019915651837
+Fiyat tasarrufu,0.75,Delta_Logistics,0.05045855174002655
+Fiyat tasarrufu,0.76,Alpha_Inc,0.6639035431628824
+Fiyat tasarrufu,0.76,Epsilon_Group,0.3715273235852477
+Fiyat tasarrufu,0.76,Gamma_Co,0.17599614088666912
+Fiyat tasarrufu,0.76,Beta_Supplies,0.8320191190257635
+Fiyat tasarrufu,0.76,Delta_Logistics,0.04987286576141092
+Fiyat tasarrufu,0.77,Alpha_Inc,0.6608007487529558
+Fiyat tasarrufu,0.77,Epsilon_Group,0.3655325883234968
+Fiyat tasarrufu,0.77,Gamma_Co,0.16866296834972458
+Fiyat tasarrufu,0.77,Beta_Supplies,0.8390183223996901
+Fiyat tasarrufu,0.77,Delta_Logistics,0.04928717978279528
+Fiyat tasarrufu,0.78,Alpha_Inc,0.6576979543430291
+Fiyat tasarrufu,0.78,Epsilon_Group,0.3595378530617459
+Fiyat tasarrufu,0.78,Gamma_Co,0.16132979581278004
+Fiyat tasarrufu,0.78,Beta_Supplies,0.8460175257736166
+Fiyat tasarrufu,0.78,Delta_Logistics,0.048701493804179645
+Fiyat tasarrufu,0.79,Alpha_Inc,0.6545951599331027
+Fiyat tasarrufu,0.79,Epsilon_Group,0.3535431177999949
+Fiyat tasarrufu,0.79,Gamma_Co,0.1539966232758355
+Fiyat tasarrufu,0.79,Beta_Supplies,0.8530167291475431
+Fiyat tasarrufu,0.79,Delta_Logistics,0.048115807825564016
+Fiyat tasarrufu,0.8,Alpha_Inc,0.6514923655231759
+Fiyat tasarrufu,0.8,Epsilon_Group,0.34754838253824394
+Fiyat tasarrufu,0.8,Gamma_Co,0.14666345073889092
+Fiyat tasarrufu,0.8,Beta_Supplies,0.8600159325214697
+Fiyat tasarrufu,0.8,Delta_Logistics,0.04753012184694837
+Fiyat tasarrufu,0.81,Alpha_Inc,0.6483895711132494
+Fiyat tasarrufu,0.81,Epsilon_Group,0.341553647276493
+Fiyat tasarrufu,0.81,Gamma_Co,0.13933027820194638
+Fiyat tasarrufu,0.81,Beta_Supplies,0.8670151358953961
+Fiyat tasarrufu,0.81,Delta_Logistics,0.04694443586833273
+Fiyat tasarrufu,0.82,Alpha_Inc,0.6452867767033228
+Fiyat tasarrufu,0.82,Epsilon_Group,0.33555891201474214
+Fiyat tasarrufu,0.82,Gamma_Co,0.13199710566500192
+Fiyat tasarrufu,0.82,Beta_Supplies,0.8740143392693227
+Fiyat tasarrufu,0.82,Delta_Logistics,0.04635874988971711
+Fiyat tasarrufu,0.83,Alpha_Inc,0.6421839822933962
+Fiyat tasarrufu,0.83,Epsilon_Group,0.3295641767529912
+Fiyat tasarrufu,0.83,Gamma_Co,0.12466393312805733
+Fiyat tasarrufu,0.83,Beta_Supplies,0.881013542643249
+Fiyat tasarrufu,0.83,Delta_Logistics,0.045773063911101475
+Fiyat tasarrufu,0.84,Alpha_Inc,0.6390811878834696
+Fiyat tasarrufu,0.84,Epsilon_Group,0.32356944149124023
+Fiyat tasarrufu,0.84,Gamma_Co,0.11733076059111279
+Fiyat tasarrufu,0.84,Beta_Supplies,0.8880127460171756
+Fiyat tasarrufu,0.84,Delta_Logistics,0.04518737793248583
+Fiyat tasarrufu,0.85,Alpha_Inc,0.635978393473543
+Fiyat tasarrufu,0.85,Epsilon_Group,0.3175747062294893
+Fiyat tasarrufu,0.85,Gamma_Co,0.10999758805416822
+Fiyat tasarrufu,0.85,Beta_Supplies,0.8950119493911022
+Fiyat tasarrufu,0.85,Delta_Logistics,0.0446016919538702
+Fiyat tasarrufu,0.86,Alpha_Inc,0.6328755990636163
+Fiyat tasarrufu,0.86,Epsilon_Group,0.3115799709677383
+Fiyat tasarrufu,0.86,Gamma_Co,0.10266441551722366
+Fiyat tasarrufu,0.86,Beta_Supplies,0.9020111527650286
+Fiyat tasarrufu,0.86,Delta_Logistics,0.04401600597525456
+Fiyat tasarrufu,0.87,Alpha_Inc,0.6297728046536899
+Fiyat tasarrufu,0.87,Epsilon_Group,0.3055852357059875
+Fiyat tasarrufu,0.87,Gamma_Co,0.09533124298027913
+Fiyat tasarrufu,0.87,Beta_Supplies,0.9090103561389554
+Fiyat tasarrufu,0.87,Delta_Logistics,0.04343031999663893
+Fiyat tasarrufu,0.88,Alpha_Inc,0.6266700102437632
+Fiyat tasarrufu,0.88,Epsilon_Group,0.29959050044423646
+Fiyat tasarrufu,0.88,Gamma_Co,0.08799807044333456
+Fiyat tasarrufu,0.88,Beta_Supplies,0.9160095595128818
+Fiyat tasarrufu,0.88,Delta_Logistics,0.04284463401802329
+Fiyat tasarrufu,0.89,Alpha_Inc,0.6235672158338366
+Fiyat tasarrufu,0.89,Epsilon_Group,0.29359576518248554
+Fiyat tasarrufu,0.89,Gamma_Co,0.08066489790639002
+Fiyat tasarrufu,0.89,Beta_Supplies,0.9230087628868082
+Fiyat tasarrufu,0.89,Delta_Logistics,0.042258948039407655
+Fiyat tasarrufu,0.9,Alpha_Inc,0.6204644214239099
+Fiyat tasarrufu,0.9,Epsilon_Group,0.28760102992073455
+Fiyat tasarrufu,0.9,Gamma_Co,0.07333172536944546
+Fiyat tasarrufu,0.9,Beta_Supplies,0.9300079662607348
+Fiyat tasarrufu,0.9,Delta_Logistics,0.04167326206079202
+Fiyat tasarrufu,0.91,Alpha_Inc,0.6173616270139834
+Fiyat tasarrufu,0.91,Epsilon_Group,0.2816062946589836
+Fiyat tasarrufu,0.91,Gamma_Co,0.0659985528325009
+Fiyat tasarrufu,0.91,Beta_Supplies,0.9370071696346614
+Fiyat tasarrufu,0.91,Delta_Logistics,0.04108757608217638
+Fiyat tasarrufu,0.92,Alpha_Inc,0.6142588326040569
+Fiyat tasarrufu,0.92,Epsilon_Group,0.27561155939723264
+Fiyat tasarrufu,0.92,Gamma_Co,0.058665380295556346
+Fiyat tasarrufu,0.92,Beta_Supplies,0.9440063730085879
+Fiyat tasarrufu,0.92,Delta_Logistics,0.04050189010356075
+Fiyat tasarrufu,0.93,Alpha_Inc,0.6111560381941302
+Fiyat tasarrufu,0.93,Epsilon_Group,0.2696168241354817
+Fiyat tasarrufu,0.93,Gamma_Co,0.051332207758611796
+Fiyat tasarrufu,0.93,Beta_Supplies,0.9510055763825144
+Fiyat tasarrufu,0.93,Delta_Logistics,0.03991620412494511
+Fiyat tasarrufu,0.94,Alpha_Inc,0.6080532437842037
+Fiyat tasarrufu,0.94,Epsilon_Group,0.26362208887373084
+Fiyat tasarrufu,0.94,Gamma_Co,0.04399903522166732
+Fiyat tasarrufu,0.94,Beta_Supplies,0.9580047797564407
+Fiyat tasarrufu,0.94,Delta_Logistics,0.039330518146329485
+Fiyat tasarrufu,0.95,Alpha_Inc,0.604950449374277
+Fiyat tasarrufu,0.95,Epsilon_Group,0.2576273536119799
+Fiyat tasarrufu,0.95,Gamma_Co,0.03666586268472277
+Fiyat tasarrufu,0.95,Beta_Supplies,0.9650039831303674
+Fiyat tasarrufu,0.95,Delta_Logistics,0.03874483216771384
+Fiyat tasarrufu,0.96,Alpha_Inc,0.6018476549643504
+Fiyat tasarrufu,0.96,Epsilon_Group,0.251632618350229
+Fiyat tasarrufu,0.96,Gamma_Co,0.029332690147778215
+Fiyat tasarrufu,0.96,Beta_Supplies,0.972003186504294
+Fiyat tasarrufu,0.96,Delta_Logistics,0.038159146189098214
+Fiyat tasarrufu,0.97,Alpha_Inc,0.598744860554424
+Fiyat tasarrufu,0.97,Epsilon_Group,0.24563788308847803
+Fiyat tasarrufu,0.97,Gamma_Co,0.021999517610833665
+Fiyat tasarrufu,0.97,Beta_Supplies,0.9790023898782205
+Fiyat tasarrufu,0.97,Delta_Logistics,0.03757346021048258
+Fiyat tasarrufu,0.98,Alpha_Inc,0.5956420661444973
+Fiyat tasarrufu,0.98,Epsilon_Group,0.23964314782672705
+Fiyat tasarrufu,0.98,Gamma_Co,0.014666345073889107
+Fiyat tasarrufu,0.98,Beta_Supplies,0.9860015932521469
+Fiyat tasarrufu,0.98,Delta_Logistics,0.036987774231866936
+Fiyat tasarrufu,0.99,Alpha_Inc,0.5925392717345708
+Fiyat tasarrufu,0.99,Epsilon_Group,0.23364841256497615
+Fiyat tasarrufu,0.99,Gamma_Co,0.007333172536944554
+Fiyat tasarrufu,0.99,Beta_Supplies,0.9930007966260734
+Fiyat tasarrufu,0.99,Delta_Logistics,0.0364020882532513
+Fiyat tasarrufu,1.0,Alpha_Inc,0.5894364773246441
+Fiyat tasarrufu,1.0,Epsilon_Group,0.2276536773032252
+Fiyat tasarrufu,1.0,Gamma_Co,0.0
+Fiyat tasarrufu,1.0,Beta_Supplies,1.0
+Fiyat tasarrufu,1.0,Delta_Logistics,0.035816402274635666
+Teslimat performansı,0.0,Alpha_Inc,0.8444522535725951
+Teslimat performansı,0.0,Epsilon_Group,0.7118118915521068
+Teslimat performansı,0.0,Gamma_Co,0.5048000591866226
+Teslimat performansı,0.0,Beta_Supplies,0.5979014165885713
+Teslimat performansı,0.0,Delta_Logistics,0.011979410435438565
+Teslimat performansı,0.01,Alpha_Inc,0.8429451025639563
+Teslimat performansı,0.01,Epsilon_Group,0.7093481753410481
+Teslimat performansı,0.01,Gamma_Co,0.5063739334519255
+Teslimat performansı,0.01,Beta_Supplies,0.592217776982766
+Teslimat performansı,0.01,Delta_Logistics,0.01547046188590798
+Teslimat performansı,0.02,Alpha_Inc,0.8414379515553172
+Teslimat performansı,0.02,Epsilon_Group,0.7068844591299892
+Teslimat performansı,0.02,Gamma_Co,0.5079478077172281
+Teslimat performansı,0.02,Beta_Supplies,0.5865341373769607
+Teslimat performansı,0.02,Delta_Logistics,0.01896151333637739
+Teslimat performansı,0.03,Alpha_Inc,0.8399308005466785
+Teslimat performansı,0.03,Epsilon_Group,0.7044207429189304
+Teslimat performansı,0.03,Gamma_Co,0.509521681982531
+Teslimat performansı,0.03,Beta_Supplies,0.5808504977711555
+Teslimat performansı,0.03,Delta_Logistics,0.022452564786846804
+Teslimat performansı,0.04,Alpha_Inc,0.8384236495380395
+Teslimat performansı,0.04,Epsilon_Group,0.7019570267078716
+Teslimat performansı,0.04,Gamma_Co,0.5110955562478336
+Teslimat performansı,0.04,Beta_Supplies,0.5751668581653503
+Teslimat performansı,0.04,Delta_Logistics,0.025943616237316225
+Teslimat performansı,0.05,Alpha_Inc,0.8369164985294006
+Teslimat performansı,0.05,Epsilon_Group,0.6994933104968128
+Teslimat performansı,0.05,Gamma_Co,0.5126694305131363
+Teslimat performansı,0.05,Beta_Supplies,0.5694832185595449
+Teslimat performansı,0.05,Delta_Logistics,0.02943466768778563
+Teslimat performansı,0.06,Alpha_Inc,0.8354093475207618
+Teslimat performansı,0.06,Epsilon_Group,0.697029594285754
+Teslimat performansı,0.06,Gamma_Co,0.5142433047784392
+Teslimat performansı,0.06,Beta_Supplies,0.5637995789537397
+Teslimat performansı,0.06,Delta_Logistics,0.03292571913825505
+Teslimat performansı,0.07,Alpha_Inc,0.8339021965121228
+Teslimat performansı,0.07,Epsilon_Group,0.6945658780746952
+Teslimat performansı,0.07,Gamma_Co,0.5158171790437419
+Teslimat performansı,0.07,Beta_Supplies,0.5581159393479345
+Teslimat performansı,0.07,Delta_Logistics,0.03641677058872447
+Teslimat performansı,0.08,Alpha_Inc,0.832395045503484
+Teslimat performansı,0.08,Epsilon_Group,0.6921021618636363
+Teslimat performansı,0.08,Gamma_Co,0.5173910533090447
+Teslimat performansı,0.08,Beta_Supplies,0.5524322997421292
+Teslimat performansı,0.08,Delta_Logistics,0.03990782203919387
+Teslimat performansı,0.09,Alpha_Inc,0.830887894494845
+Teslimat performansı,0.09,Epsilon_Group,0.6896384456525775
+Teslimat performansı,0.09,Gamma_Co,0.5189649275743474
+Teslimat performansı,0.09,Beta_Supplies,0.546748660136324
+Teslimat performansı,0.09,Delta_Logistics,0.04339887348966329
+Teslimat performansı,0.1,Alpha_Inc,0.8293807434862062
+Teslimat performansı,0.1,Epsilon_Group,0.6871747294415188
+Teslimat performansı,0.1,Gamma_Co,0.5205388018396502
+Teslimat performansı,0.1,Beta_Supplies,0.5410650205305185
+Teslimat performansı,0.1,Delta_Logistics,0.0468899249401327
+Teslimat performansı,0.11,Alpha_Inc,0.8278735924775673
+Teslimat performansı,0.11,Epsilon_Group,0.6847110132304599
+Teslimat performansı,0.11,Gamma_Co,0.5221126761049529
+Teslimat performansı,0.11,Beta_Supplies,0.5353813809247133
+Teslimat performansı,0.11,Delta_Logistics,0.050380976390602114
+Teslimat performansı,0.12,Alpha_Inc,0.8263664414689283
+Teslimat performansı,0.12,Epsilon_Group,0.6822472970194011
+Teslimat performansı,0.12,Gamma_Co,0.5236865503702557
+Teslimat performansı,0.12,Beta_Supplies,0.5296977413189081
+Teslimat performansı,0.12,Delta_Logistics,0.05387202784107153
+Teslimat performansı,0.13,Alpha_Inc,0.8248592904602894
+Teslimat performansı,0.13,Epsilon_Group,0.6797835808083423
+Teslimat performansı,0.13,Gamma_Co,0.5252604246355584
+Teslimat performansı,0.13,Beta_Supplies,0.5240141017131028
+Teslimat performansı,0.13,Delta_Logistics,0.05736307929154094
+Teslimat performansı,0.14,Alpha_Inc,0.8233521394516505
+Teslimat performansı,0.14,Epsilon_Group,0.6773198645972835
+Teslimat performansı,0.14,Gamma_Co,0.5268342989008612
+Teslimat performansı,0.14,Beta_Supplies,0.5183304621072976
+Teslimat performansı,0.14,Delta_Logistics,0.06085413074201036
+Teslimat performansı,0.15,Alpha_Inc,0.8218449884430117
+Teslimat performansı,0.15,Epsilon_Group,0.6748561483862247
+Teslimat performansı,0.15,Gamma_Co,0.528408173166164
+Teslimat performansı,0.15,Beta_Supplies,0.5126468225014923
+Teslimat performansı,0.15,Delta_Logistics,0.06434518219247977
+Teslimat performansı,0.16,Alpha_Inc,0.8203378374343727
+Teslimat performansı,0.16,Epsilon_Group,0.6723924321751659
+Teslimat performansı,0.16,Gamma_Co,0.5299820474314666
+Teslimat performansı,0.16,Beta_Supplies,0.506963182895687
+Teslimat performansı,0.16,Delta_Logistics,0.06783623364294919
+Teslimat performansı,0.17,Alpha_Inc,0.818830686425734
+Teslimat performansı,0.17,Epsilon_Group,0.6699287159641072
+Teslimat performansı,0.17,Gamma_Co,0.5315559216967695
+Teslimat performansı,0.17,Beta_Supplies,0.5012795432898818
+Teslimat performansı,0.17,Delta_Logistics,0.07132728509341861
+Teslimat performansı,0.18,Alpha_Inc,0.817323535417095
+Teslimat performansı,0.18,Epsilon_Group,0.6674649997530482
+Teslimat performansı,0.18,Gamma_Co,0.5331297959620722
+Teslimat performansı,0.18,Beta_Supplies,0.4955959036840765
+Teslimat performansı,0.18,Delta_Logistics,0.07481833654388802
+Teslimat performansı,0.19,Alpha_Inc,0.8158163844084563
+Teslimat performansı,0.19,Epsilon_Group,0.6650012835419894
+Teslimat performansı,0.19,Gamma_Co,0.5347036702273749
+Teslimat performansı,0.19,Beta_Supplies,0.4899122640782712
+Teslimat performansı,0.19,Delta_Logistics,0.07830938799435742
+Teslimat performansı,0.2,Alpha_Inc,0.8143092333998173
+Teslimat performansı,0.2,Epsilon_Group,0.6625375673309306
+Teslimat performansı,0.2,Gamma_Co,0.5362775444926777
+Teslimat performansı,0.2,Beta_Supplies,0.48422862447246595
+Teslimat performansı,0.2,Delta_Logistics,0.08180043944482684
+Teslimat performansı,0.21,Alpha_Inc,0.8128020823911783
+Teslimat performansı,0.21,Epsilon_Group,0.6600738511198718
+Teslimat performansı,0.21,Gamma_Co,0.5378514187579804
+Teslimat performansı,0.21,Beta_Supplies,0.47854498486666075
+Teslimat performansı,0.21,Delta_Logistics,0.08529149089529625
+Teslimat performansı,0.22,Alpha_Inc,0.8112949313825395
+Teslimat performansı,0.22,Epsilon_Group,0.657610134908813
+Teslimat performansı,0.22,Gamma_Co,0.5394252930232832
+Teslimat performansı,0.22,Beta_Supplies,0.47286134526085544
+Teslimat performansı,0.22,Delta_Logistics,0.08878254234576567
+Teslimat performansı,0.23,Alpha_Inc,0.8097877803739006
+Teslimat performansı,0.23,Epsilon_Group,0.6551464186977543
+Teslimat performansı,0.23,Gamma_Co,0.540999167288586
+Teslimat performansı,0.23,Beta_Supplies,0.4671777056550502
+Teslimat performansı,0.23,Delta_Logistics,0.09227359379623509
+Teslimat performansı,0.24,Alpha_Inc,0.8082806293652616
+Teslimat performansı,0.24,Epsilon_Group,0.6526827024866954
+Teslimat performansı,0.24,Gamma_Co,0.5425730415538887
+Teslimat performansı,0.24,Beta_Supplies,0.461494066049245
+Teslimat performansı,0.24,Delta_Logistics,0.0957646452467045
+Teslimat performansı,0.25,Alpha_Inc,0.8067734783566228
+Teslimat performansı,0.25,Epsilon_Group,0.6502189862756366
+Teslimat performansı,0.25,Gamma_Co,0.5441469158191914
+Teslimat performansı,0.25,Beta_Supplies,0.4558104264434396
+Teslimat performansı,0.25,Delta_Logistics,0.0992556966971739
+Teslimat performansı,0.26,Alpha_Inc,0.805266327347984
+Teslimat performansı,0.26,Epsilon_Group,0.6477552700645779
+Teslimat performansı,0.26,Gamma_Co,0.5457207900844943
+Teslimat performansı,0.26,Beta_Supplies,0.4501267868376344
+Teslimat performansı,0.26,Delta_Logistics,0.10274674814764335
+Teslimat performansı,0.27,Alpha_Inc,0.803759176339345
+Teslimat performansı,0.27,Epsilon_Group,0.6452915538535189
+Teslimat performansı,0.27,Gamma_Co,0.547294664349797
+Teslimat performansı,0.27,Beta_Supplies,0.4444431472318291
+Teslimat performansı,0.27,Delta_Logistics,0.10623779959811273
+Teslimat performansı,0.28,Alpha_Inc,0.802252025330706
+Teslimat performansı,0.28,Epsilon_Group,0.6428278376424601
+Teslimat performansı,0.28,Gamma_Co,0.5488685386150997
+Teslimat performansı,0.28,Beta_Supplies,0.43875950762602384
+Teslimat performansı,0.28,Delta_Logistics,0.10972885104858217
+Teslimat performansı,0.29,Alpha_Inc,0.8007448743220673
+Teslimat performansı,0.29,Epsilon_Group,0.6403641214314013
+Teslimat performansı,0.29,Gamma_Co,0.5504424128804025
+Teslimat performansı,0.29,Beta_Supplies,0.43307586802021864
+Teslimat performansı,0.29,Delta_Logistics,0.11321990249905158
+Teslimat performansı,0.3,Alpha_Inc,0.7992377233134282
+Teslimat performansı,0.3,Epsilon_Group,0.6379004052203424
+Teslimat performansı,0.3,Gamma_Co,0.5520162871457052
+Teslimat performansı,0.3,Beta_Supplies,0.42739222841441327
+Teslimat performansı,0.3,Delta_Logistics,0.11671095394952098
+Teslimat performansı,0.31,Alpha_Inc,0.7977305723047894
+Teslimat performansı,0.31,Epsilon_Group,0.6354366890092835
+Teslimat performansı,0.31,Gamma_Co,0.5535901614110079
+Teslimat performansı,0.31,Beta_Supplies,0.42170858880860806
+Teslimat performansı,0.31,Delta_Logistics,0.12020200539999039
+Teslimat performansı,0.32,Alpha_Inc,0.7962234212961506
+Teslimat performansı,0.32,Epsilon_Group,0.6329729727982248
+Teslimat performansı,0.32,Gamma_Co,0.5551640356763109
+Teslimat performansı,0.32,Beta_Supplies,0.4160249492028028
+Teslimat performansı,0.32,Delta_Logistics,0.12369305685045984
+Teslimat performansı,0.33,Alpha_Inc,0.7947162702875115
+Teslimat performansı,0.33,Epsilon_Group,0.630509256587166
+Teslimat performansı,0.33,Gamma_Co,0.5567379099416134
+Teslimat performansı,0.33,Beta_Supplies,0.4103413095969975
+Teslimat performansı,0.33,Delta_Logistics,0.12718410830092922
+Teslimat performansı,0.34,Alpha_Inc,0.7932091192788726
+Teslimat performansı,0.34,Epsilon_Group,0.6280455403761072
+Teslimat performansı,0.34,Gamma_Co,0.5583117842069162
+Teslimat performansı,0.34,Beta_Supplies,0.40465766999119224
+Teslimat performansı,0.34,Delta_Logistics,0.13067515975139865
+Teslimat performansı,0.35,Alpha_Inc,0.791701968270234
+Teslimat performansı,0.35,Epsilon_Group,0.6255818241650485
+Teslimat performansı,0.35,Gamma_Co,0.559885658472219
+Teslimat performansı,0.35,Beta_Supplies,0.39897403038538704
+Teslimat performansı,0.35,Delta_Logistics,0.13416621120186806
+Teslimat performansı,0.36,Alpha_Inc,0.790194817261595
+Teslimat performansı,0.36,Epsilon_Group,0.6231181079539896
+Teslimat performansı,0.36,Gamma_Co,0.5614595327375217
+Teslimat performansı,0.36,Beta_Supplies,0.3932903907795818
+Teslimat performansı,0.36,Delta_Logistics,0.13765726265233746
+Teslimat performansı,0.37,Alpha_Inc,0.788687666252956
+Teslimat performansı,0.37,Epsilon_Group,0.6206543917429308
+Teslimat performansı,0.37,Gamma_Co,0.5630334070028244
+Teslimat performansı,0.37,Beta_Supplies,0.38760675117377646
+Teslimat performansı,0.37,Delta_Logistics,0.14114831410280687
+Teslimat performansı,0.38,Alpha_Inc,0.7871805152443172
+Teslimat performansı,0.38,Epsilon_Group,0.618190675531872
+Teslimat performansı,0.38,Gamma_Co,0.5646072812681273
+Teslimat performansı,0.38,Beta_Supplies,0.38192311156797126
+Teslimat performansı,0.38,Delta_Logistics,0.1446393655532763
+Teslimat performansı,0.39,Alpha_Inc,0.7856733642356784
+Teslimat performansı,0.39,Epsilon_Group,0.6157269593208132
+Teslimat performansı,0.39,Gamma_Co,0.56618115553343
+Teslimat performansı,0.39,Beta_Supplies,0.37623947196216595
+Teslimat performansı,0.39,Delta_Logistics,0.1481304170037457
+Teslimat performansı,0.4,Alpha_Inc,0.7841662132270394
+Teslimat performansı,0.4,Epsilon_Group,0.6132632431097542
+Teslimat performansı,0.4,Gamma_Co,0.5677550297987327
+Teslimat performansı,0.4,Beta_Supplies,0.3705558323563607
+Teslimat performansı,0.4,Delta_Logistics,0.15162146845421512
+Teslimat performansı,0.41,Alpha_Inc,0.7826590622184006
+Teslimat performansı,0.41,Epsilon_Group,0.6107995268986955
+Teslimat performansı,0.41,Gamma_Co,0.5693289040640356
+Teslimat performansı,0.41,Beta_Supplies,0.3648721927505555
+Teslimat performansı,0.41,Delta_Logistics,0.15511251990468453
+Teslimat performansı,0.42,Alpha_Inc,0.7811519112097616
+Teslimat performansı,0.42,Epsilon_Group,0.6083358106876366
+Teslimat performansı,0.42,Gamma_Co,0.5709027783293383
+Teslimat performansı,0.42,Beta_Supplies,0.3591885531447502
+Teslimat performansı,0.42,Delta_Logistics,0.15860357135515393
+Teslimat performansı,0.43,Alpha_Inc,0.7796447602011227
+Teslimat performansı,0.43,Epsilon_Group,0.605872094476578
+Teslimat performansı,0.43,Gamma_Co,0.572476652594641
+Teslimat performansı,0.43,Beta_Supplies,0.3535049135389449
+Teslimat performansı,0.43,Delta_Logistics,0.16209462280562337
+Teslimat performansı,0.44,Alpha_Inc,0.778137609192484
+Teslimat performansı,0.44,Epsilon_Group,0.6034083782655192
+Teslimat performansı,0.44,Gamma_Co,0.5740505268599438
+Teslimat performansı,0.44,Beta_Supplies,0.34782127393313966
+Teslimat performansı,0.44,Delta_Logistics,0.16558567425609277
+Teslimat performansı,0.45,Alpha_Inc,0.776630458183845
+Teslimat performansı,0.45,Epsilon_Group,0.6009446620544603
+Teslimat performansı,0.45,Gamma_Co,0.5756244011252466
+Teslimat performansı,0.45,Beta_Supplies,0.3421376343273344
+Teslimat performansı,0.45,Delta_Logistics,0.16907672570656218
+Teslimat performansı,0.46,Alpha_Inc,0.775123307175206
+Teslimat performansı,0.46,Epsilon_Group,0.5984809458434015
+Teslimat performansı,0.46,Gamma_Co,0.5771982753905492
+Teslimat performansı,0.46,Beta_Supplies,0.3364539947215291
+Teslimat performansı,0.46,Delta_Logistics,0.1725677771570316
+Teslimat performansı,0.47,Alpha_Inc,0.7736161561665672
+Teslimat performansı,0.47,Epsilon_Group,0.5960172296323427
+Teslimat performansı,0.47,Gamma_Co,0.578772149655852
+Teslimat performansı,0.47,Beta_Supplies,0.3307703551157239
+Teslimat performansı,0.47,Delta_Logistics,0.17605882860750102
+Teslimat performansı,0.48,Alpha_Inc,0.7721090051579282
+Teslimat performansı,0.48,Epsilon_Group,0.5935535134212839
+Teslimat performansı,0.48,Gamma_Co,0.5803460239211549
+Teslimat performansı,0.48,Beta_Supplies,0.3250867155099185
+Teslimat performansı,0.48,Delta_Logistics,0.17954988005797043
+Teslimat performansı,0.49,Alpha_Inc,0.7706018541492894
+Teslimat performansı,0.49,Epsilon_Group,0.5910897972102249
+Teslimat performansı,0.49,Gamma_Co,0.5819198981864575
+Teslimat performansı,0.49,Beta_Supplies,0.3194030759041133
+Teslimat performansı,0.49,Delta_Logistics,0.18304093150843984
+Teslimat performansı,0.5,Alpha_Inc,0.7690947031406506
+Teslimat performansı,0.5,Epsilon_Group,0.5886260809991662
+Teslimat performansı,0.5,Gamma_Co,0.5834937724517605
+Teslimat performansı,0.5,Beta_Supplies,0.3137194362983081
+Teslimat performansı,0.5,Delta_Logistics,0.18653198295890927
+Teslimat performansı,0.51,Alpha_Inc,0.7675875521320117
+Teslimat performansı,0.51,Epsilon_Group,0.5861623647881075
+Teslimat performansı,0.51,Gamma_Co,0.585067646717063
+Teslimat performansı,0.51,Beta_Supplies,0.30803579669250275
+Teslimat performansı,0.51,Delta_Logistics,0.19002303440937868
+Teslimat performansı,0.52,Alpha_Inc,0.7660804011233726
+Teslimat performansı,0.52,Epsilon_Group,0.5836986485770486
+Teslimat performansı,0.52,Gamma_Co,0.5866415209823658
+Teslimat performansı,0.52,Beta_Supplies,0.30235215708669755
+Teslimat performansı,0.52,Delta_Logistics,0.19351408585984808
+Teslimat performansı,0.53,Alpha_Inc,0.7645732501147338
+Teslimat performansı,0.53,Epsilon_Group,0.5812349323659897
+Teslimat performansı,0.53,Gamma_Co,0.5882153952476685
+Teslimat performansı,0.53,Beta_Supplies,0.2966685174808922
+Teslimat performansı,0.53,Delta_Logistics,0.1970051373103175
+Teslimat performansı,0.54,Alpha_Inc,0.763066099106095
+Teslimat performansı,0.54,Epsilon_Group,0.578771216154931
+Teslimat performansı,0.54,Gamma_Co,0.5897892695129713
+Teslimat performansı,0.54,Beta_Supplies,0.290984877875087
+Teslimat performansı,0.54,Delta_Logistics,0.2004961887607869
+Teslimat performansı,0.55,Alpha_Inc,0.7615589480974561
+Teslimat performansı,0.55,Epsilon_Group,0.5763074999438721
+Teslimat performansı,0.55,Gamma_Co,0.591363143778274
+Teslimat performansı,0.55,Beta_Supplies,0.28530123826928167
+Teslimat performansı,0.55,Delta_Logistics,0.20398724021125636
+Teslimat performansı,0.56,Alpha_Inc,0.7600517970888171
+Teslimat performansı,0.56,Epsilon_Group,0.5738437837328133
+Teslimat performansı,0.56,Gamma_Co,0.5929370180435768
+Teslimat performansı,0.56,Beta_Supplies,0.2796175986634764
+Teslimat performansı,0.56,Delta_Logistics,0.20747829166172577
+Teslimat performansı,0.57,Alpha_Inc,0.7585446460801782
+Teslimat performansı,0.57,Epsilon_Group,0.5713800675217546
+Teslimat performansı,0.57,Gamma_Co,0.5945108923088794
+Teslimat performansı,0.57,Beta_Supplies,0.2739339590576712
+Teslimat performansı,0.57,Delta_Logistics,0.21096934311219512
+Teslimat performansı,0.58,Alpha_Inc,0.7570374950715395
+Teslimat performansı,0.58,Epsilon_Group,0.5689163513106956
+Teslimat performansı,0.58,Gamma_Co,0.5960847665741823
+Teslimat performansı,0.58,Beta_Supplies,0.26825031945186595
+Teslimat performansı,0.58,Delta_Logistics,0.21446039456266452
+Teslimat performansı,0.59,Alpha_Inc,0.7555303440629006
+Teslimat performansı,0.59,Epsilon_Group,0.566452635099637
+Teslimat performansı,0.59,Gamma_Co,0.5976586408394852
+Teslimat performansı,0.59,Beta_Supplies,0.26256667984606075
+Teslimat performansı,0.59,Delta_Logistics,0.21795144601313401
+Teslimat performansı,0.6,Alpha_Inc,0.7540231930542616
+Teslimat performansı,0.6,Epsilon_Group,0.5639889188885782
+Teslimat performansı,0.6,Gamma_Co,0.5992325151047878
+Teslimat performansı,0.6,Beta_Supplies,0.2568830402402554
+Teslimat performansı,0.6,Delta_Logistics,0.2214424974636034
+Teslimat performansı,0.61,Alpha_Inc,0.7525160420456227
+Teslimat performansı,0.61,Epsilon_Group,0.5615252026775193
+Teslimat performansı,0.61,Gamma_Co,0.6008063893700907
+Teslimat performansı,0.61,Beta_Supplies,0.2511994006344502
+Teslimat performansı,0.61,Delta_Logistics,0.22493354891407283
+Teslimat performansı,0.62,Alpha_Inc,0.7510088910369839
+Teslimat performansı,0.62,Epsilon_Group,0.5590614864664604
+Teslimat performansı,0.62,Gamma_Co,0.6023802636353933
+Teslimat performansı,0.62,Beta_Supplies,0.2455157610286449
+Teslimat performansı,0.62,Delta_Logistics,0.2284246003645422
+Teslimat performansı,0.63,Alpha_Inc,0.7495017400283449
+Teslimat performansı,0.63,Epsilon_Group,0.5565977702554017
+Teslimat performansı,0.63,Gamma_Co,0.6039541379006961
+Teslimat performansı,0.63,Beta_Supplies,0.2398321214228396
+Teslimat performansı,0.63,Delta_Logistics,0.23191565181501164
+Teslimat performansı,0.64,Alpha_Inc,0.7479945890197061
+Teslimat performansı,0.64,Epsilon_Group,0.5541340540443428
+Teslimat performansı,0.64,Gamma_Co,0.6055280121659987
+Teslimat performansı,0.64,Beta_Supplies,0.23414848181703432
+Teslimat performansı,0.64,Delta_Logistics,0.23540670326548105
+Teslimat performansı,0.65,Alpha_Inc,0.7464874380110671
+Teslimat performansı,0.65,Epsilon_Group,0.551670337833284
+Teslimat performansı,0.65,Gamma_Co,0.6071018864313015
+Teslimat performansı,0.65,Beta_Supplies,0.22846484221122906
+Teslimat performansı,0.65,Delta_Logistics,0.23889775471595046
+Teslimat performansı,0.66,Alpha_Inc,0.7449802870024282
+Teslimat performansı,0.66,Epsilon_Group,0.5492066216222253
+Teslimat performansı,0.66,Gamma_Co,0.6086757606966043
+Teslimat performansı,0.66,Beta_Supplies,0.22278120260542378
+Teslimat performansı,0.66,Delta_Logistics,0.24238880616641986
+Teslimat performansı,0.67,Alpha_Inc,0.7434731359937893
+Teslimat performansı,0.67,Epsilon_Group,0.5467429054111664
+Teslimat performansı,0.67,Gamma_Co,0.6102496349619071
+Teslimat performansı,0.67,Beta_Supplies,0.21709756299961852
+Teslimat performansı,0.67,Delta_Logistics,0.24587985761688932
+Teslimat performansı,0.68,Alpha_Inc,0.7419659849851503
+Teslimat performansı,0.68,Epsilon_Group,0.5442791892001075
+Teslimat performansı,0.68,Gamma_Co,0.6118235092272097
+Teslimat performansı,0.68,Beta_Supplies,0.21141392339381326
+Teslimat performansı,0.68,Delta_Logistics,0.24937090906735873
+Teslimat performansı,0.69,Alpha_Inc,0.7404588339765116
+Teslimat performansı,0.69,Epsilon_Group,0.5418154729890489
+Teslimat performansı,0.69,Gamma_Co,0.6133973834925126
+Teslimat performansı,0.69,Beta_Supplies,0.20573028378800803
+Teslimat performansı,0.69,Delta_Logistics,0.2528619605178281
+Teslimat performansı,0.7,Alpha_Inc,0.7389516829678728
+Teslimat performansı,0.7,Epsilon_Group,0.53935175677799
+Teslimat performansı,0.7,Gamma_Co,0.6149712577578154
+Teslimat performansı,0.7,Beta_Supplies,0.2000466441822028
+Teslimat performansı,0.7,Delta_Logistics,0.2563530119682975
+Teslimat performansı,0.71,Alpha_Inc,0.7374445319592339
+Teslimat performansı,0.71,Epsilon_Group,0.5368880405669313
+Teslimat performansı,0.71,Gamma_Co,0.6165451320231182
+Teslimat performansı,0.71,Beta_Supplies,0.19436300457639755
+Teslimat performansı,0.71,Delta_Logistics,0.259844063418767
+Teslimat performansı,0.72,Alpha_Inc,0.7359373809505949
+Teslimat performansı,0.72,Epsilon_Group,0.5344243243558724
+Teslimat performansı,0.72,Gamma_Co,0.6181190062884208
+Teslimat performansı,0.72,Beta_Supplies,0.18867936497059223
+Teslimat performansı,0.72,Delta_Logistics,0.26333511486923633
+Teslimat performansı,0.73,Alpha_Inc,0.734430229941956
+Teslimat performansı,0.73,Epsilon_Group,0.5319606081448135
+Teslimat performansı,0.73,Gamma_Co,0.6196928805537236
+Teslimat performansı,0.73,Beta_Supplies,0.18299572536478698
+Teslimat performansı,0.73,Delta_Logistics,0.26682616631970574
+Teslimat performansı,0.74,Alpha_Inc,0.7329230789333171
+Teslimat performansı,0.74,Epsilon_Group,0.5294968919337547
+Teslimat performansı,0.74,Gamma_Co,0.6212667548190264
+Teslimat performansı,0.74,Beta_Supplies,0.1773120857589817
+Teslimat performansı,0.74,Delta_Logistics,0.2703172177701752
+Teslimat performansı,0.75,Alpha_Inc,0.7314159279246784
+Teslimat performansı,0.75,Epsilon_Group,0.5270331757226959
+Teslimat performansı,0.75,Gamma_Co,0.622840629084329
+Teslimat performansı,0.75,Beta_Supplies,0.17162844615317646
+Teslimat performansı,0.75,Delta_Logistics,0.27380826922064455
+Teslimat performansı,0.76,Alpha_Inc,0.7299087769160393
+Teslimat performansı,0.76,Epsilon_Group,0.5245694595116371
+Teslimat performansı,0.76,Gamma_Co,0.6244145033496319
+Teslimat performansı,0.76,Beta_Supplies,0.16594480654737118
+Teslimat performansı,0.76,Delta_Logistics,0.277299320671114
+Teslimat performansı,0.77,Alpha_Inc,0.7284016259074003
+Teslimat performansı,0.77,Epsilon_Group,0.5221057433005782
+Teslimat performansı,0.77,Gamma_Co,0.6259883776149346
+Teslimat performansı,0.77,Beta_Supplies,0.1602611669415659
+Teslimat performansı,0.77,Delta_Logistics,0.2807903721215835
+Teslimat performansı,0.78,Alpha_Inc,0.7268944748987615
+Teslimat performansı,0.78,Epsilon_Group,0.5196420270895195
+Teslimat performansı,0.78,Gamma_Co,0.6275622518802373
+Teslimat performansı,0.78,Beta_Supplies,0.15457752733576063
+Teslimat performansı,0.78,Delta_Logistics,0.2842814235720528
+Teslimat performansı,0.79,Alpha_Inc,0.7253873238901226
+Teslimat performansı,0.79,Epsilon_Group,0.5171783108784607
+Teslimat performansı,0.79,Gamma_Co,0.6291361261455402
+Teslimat performansı,0.79,Beta_Supplies,0.14889388772995535
+Teslimat performansı,0.79,Delta_Logistics,0.2877724750225223
+Teslimat performansı,0.8,Alpha_Inc,0.7238801728814837
+Teslimat performansı,0.8,Epsilon_Group,0.5147145946674019
+Teslimat performansı,0.8,Gamma_Co,0.6307100004108428
+Teslimat performansı,0.8,Beta_Supplies,0.1432102481241501
+Teslimat performansı,0.8,Delta_Logistics,0.29126352647299164
+Teslimat performansı,0.81,Alpha_Inc,0.722373021872845
+Teslimat performansı,0.81,Epsilon_Group,0.5122508784563431
+Teslimat performansı,0.81,Gamma_Co,0.6322838746761458
+Teslimat performansı,0.81,Beta_Supplies,0.13752660851834483
+Teslimat performansı,0.81,Delta_Logistics,0.29475457792346116
+Teslimat performansı,0.82,Alpha_Inc,0.720865870864206
+Teslimat performansı,0.82,Epsilon_Group,0.5097871622452842
+Teslimat performansı,0.82,Gamma_Co,0.6338577489414484
+Teslimat performansı,0.82,Beta_Supplies,0.13184296891253963
+Teslimat performansı,0.82,Delta_Logistics,0.2982456293739305
+Teslimat performansı,0.83,Alpha_Inc,0.7193587198555672
+Teslimat performansı,0.83,Epsilon_Group,0.5073234460342254
+Teslimat performansı,0.83,Gamma_Co,0.6354316232067511
+Teslimat performansı,0.83,Beta_Supplies,0.12615932930673435
+Teslimat performansı,0.83,Delta_Logistics,0.30173668082439986
+Teslimat performansı,0.84,Alpha_Inc,0.7178515688469282
+Teslimat performansı,0.84,Epsilon_Group,0.5048597298231666
+Teslimat performansı,0.84,Gamma_Co,0.6370054974720538
+Teslimat performansı,0.84,Beta_Supplies,0.12047568970092909
+Teslimat performansı,0.84,Delta_Logistics,0.3052277322748693
+Teslimat performansı,0.85,Alpha_Inc,0.7163444178382893
+Teslimat performansı,0.85,Epsilon_Group,0.5023960136121077
+Teslimat performansı,0.85,Gamma_Co,0.6385793717373566
+Teslimat performansı,0.85,Beta_Supplies,0.1147920500951238
+Teslimat performansı,0.85,Delta_Logistics,0.30871878372533873
+Teslimat performansı,0.86,Alpha_Inc,0.7148372668296504
+Teslimat performansı,0.86,Epsilon_Group,0.49993229740104905
+Teslimat performansı,0.86,Gamma_Co,0.6401532460026593
+Teslimat performansı,0.86,Beta_Supplies,0.10910841048931855
+Teslimat performansı,0.86,Delta_Logistics,0.31220983517580814
+Teslimat performansı,0.87,Alpha_Inc,0.7133301158210116
+Teslimat performansı,0.87,Epsilon_Group,0.49746858118999016
+Teslimat performansı,0.87,Gamma_Co,0.6417271202679621
+Teslimat performansı,0.87,Beta_Supplies,0.10342477088351326
+Teslimat performansı,0.87,Delta_Logistics,0.31570088662627754
+Teslimat performansı,0.88,Alpha_Inc,0.7118229648123727
+Teslimat performansı,0.88,Epsilon_Group,0.49500486497893137
+Teslimat performansı,0.88,Gamma_Co,0.6433009945332648
+Teslimat performansı,0.88,Beta_Supplies,0.097741131277708
+Teslimat performansı,0.88,Delta_Logistics,0.31919193807674695
+Teslimat performansı,0.89,Alpha_Inc,0.7103158138037338
+Teslimat performansı,0.89,Epsilon_Group,0.4925411487678726
+Teslimat performansı,0.89,Gamma_Co,0.6448748687985676
+Teslimat performansı,0.89,Beta_Supplies,0.09205749167190273
+Teslimat performansı,0.89,Delta_Logistics,0.3226829895272164
+Teslimat performansı,0.9,Alpha_Inc,0.7088086627950949
+Teslimat performansı,0.9,Epsilon_Group,0.49007743255681374
+Teslimat performansı,0.9,Gamma_Co,0.6464487430638703
+Teslimat performansı,0.9,Beta_Supplies,0.08637385206609746
+Teslimat performansı,0.9,Delta_Logistics,0.3261740409776858
+Teslimat performansı,0.91,Alpha_Inc,0.707301511786456
+Teslimat performansı,0.91,Epsilon_Group,0.4876137163457549
+Teslimat performansı,0.91,Gamma_Co,0.648022617329173
+Teslimat performansı,0.91,Beta_Supplies,0.08069021246029219
+Teslimat performansı,0.91,Delta_Logistics,0.3296650924281552
+Teslimat performansı,0.92,Alpha_Inc,0.7057943607778171
+Teslimat performansı,0.92,Epsilon_Group,0.48515000013469606
+Teslimat performansı,0.92,Gamma_Co,0.6495964915944759
+Teslimat performansı,0.92,Beta_Supplies,0.07500657285448692
+Teslimat performansı,0.92,Delta_Logistics,0.33315614387862463
+Teslimat performansı,0.93,Alpha_Inc,0.7042872097691782
+Teslimat performansı,0.93,Epsilon_Group,0.4826862839236374
+Teslimat performansı,0.93,Gamma_Co,0.6511703658597786
+Teslimat performansı,0.93,Beta_Supplies,0.06932293324868166
+Teslimat performansı,0.93,Delta_Logistics,0.33664719532909415
+Teslimat performansı,0.94,Alpha_Inc,0.7027800587605393
+Teslimat performansı,0.94,Epsilon_Group,0.4802225677125785
+Teslimat performansı,0.94,Gamma_Co,0.6527442401250814
+Teslimat performansı,0.94,Beta_Supplies,0.06363929364287646
+Teslimat performansı,0.94,Delta_Logistics,0.34013824677956345
+Teslimat performansı,0.95,Alpha_Inc,0.7012729077519004
+Teslimat performansı,0.95,Epsilon_Group,0.4777588515015197
+Teslimat performansı,0.95,Gamma_Co,0.6543181143903841
+Teslimat performansı,0.95,Beta_Supplies,0.05795565403707119
+Teslimat performansı,0.95,Delta_Logistics,0.34362929823003285
+Teslimat performansı,0.96,Alpha_Inc,0.6997657567432615
+Teslimat performansı,0.96,Epsilon_Group,0.4752951352904609
+Teslimat performansı,0.96,Gamma_Co,0.6558919886556869
+Teslimat performansı,0.96,Beta_Supplies,0.05227201443126591
+Teslimat performansı,0.96,Delta_Logistics,0.3471203496805023
+Teslimat performansı,0.97,Alpha_Inc,0.6982586057346226
+Teslimat performansı,0.97,Epsilon_Group,0.472831419079402
+Teslimat performansı,0.97,Gamma_Co,0.6574658629209896
+Teslimat performansı,0.97,Beta_Supplies,0.046588374825460646
+Teslimat performansı,0.97,Delta_Logistics,0.35061140113097167
+Teslimat performansı,0.98,Alpha_Inc,0.6967514547259838
+Teslimat performansı,0.98,Epsilon_Group,0.4703677028683432
+Teslimat performansı,0.98,Gamma_Co,0.6590397371862924
+Teslimat performansı,0.98,Beta_Supplies,0.04090473521965537
+Teslimat performansı,0.98,Delta_Logistics,0.35410245258144113
+Teslimat performansı,0.99,Alpha_Inc,0.6952443037173449
+Teslimat performansı,0.99,Epsilon_Group,0.4679039866572844
+Teslimat performansı,0.99,Gamma_Co,0.6606136114515951
+Teslimat performansı,0.99,Beta_Supplies,0.035221095613850104
+Teslimat performansı,0.99,Delta_Logistics,0.3575935040319105
+Teslimat performansı,1.0,Alpha_Inc,0.693737152708706
+Teslimat performansı,1.0,Epsilon_Group,0.4654402704462256
+Teslimat performansı,1.0,Gamma_Co,0.6621874857168979
+Teslimat performansı,1.0,Beta_Supplies,0.029537456008044836
+Teslimat performansı,1.0,Delta_Logistics,0.36108455548237994
+Kalite,0.0,Alpha_Inc,0.6832819743148961
+Kalite,0.0,Epsilon_Group,0.4655156885645543
+Kalite,0.0,Gamma_Co,0.35657245750824806
+Kalite,0.0,Beta_Supplies,0.5570737751361488
+Kalite,0.0,Delta_Logistics,0.13496874016156066
+Kalite,0.01,Alpha_Inc,0.686449154571747
+Kalite,0.01,Epsilon_Group,0.4702825089384439
+Kalite,0.01,Gamma_Co,0.3608347079418742
+Kalite,0.01,Beta_Supplies,0.5554590670864198
+Kalite,0.01,Delta_Logistics,0.13361905275994507
+Kalite,0.02,Alpha_Inc,0.6896163348285981
+Kalite,0.02,Epsilon_Group,0.4750493293123335
+Kalite,0.02,Gamma_Co,0.3650969583755004
+Kalite,0.02,Beta_Supplies,0.5538443590366908
+Kalite,0.02,Delta_Logistics,0.13226936535832945
+Kalite,0.03,Alpha_Inc,0.6927835150854491
+Kalite,0.03,Epsilon_Group,0.4798161496862231
+Kalite,0.03,Gamma_Co,0.36935920880912654
+Kalite,0.03,Beta_Supplies,0.5522296509869618
+Kalite,0.03,Delta_Logistics,0.13091967795671383
+Kalite,0.04,Alpha_Inc,0.6959506953423003
+Kalite,0.04,Epsilon_Group,0.48458297006011286
+Kalite,0.04,Gamma_Co,0.3736214592427527
+Kalite,0.04,Beta_Supplies,0.5506149429372329
+Kalite,0.04,Delta_Logistics,0.12956999055509824
+Kalite,0.05,Alpha_Inc,0.6991178755991512
+Kalite,0.05,Epsilon_Group,0.48934979043400245
+Kalite,0.05,Gamma_Co,0.37788370967637874
+Kalite,0.05,Beta_Supplies,0.5490002348875038
+Kalite,0.05,Delta_Logistics,0.1282203031534826
+Kalite,0.06,Alpha_Inc,0.7022850558560023
+Kalite,0.06,Epsilon_Group,0.4941166108078922
+Kalite,0.06,Gamma_Co,0.382145960110005
+Kalite,0.06,Beta_Supplies,0.547385526837775
+Kalite,0.06,Delta_Logistics,0.126870615751867
+Kalite,0.07,Alpha_Inc,0.7054522361128532
+Kalite,0.07,Epsilon_Group,0.49888343118178186
+Kalite,0.07,Gamma_Co,0.3864082105436311
+Kalite,0.07,Beta_Supplies,0.5457708187880458
+Kalite,0.07,Delta_Logistics,0.1255209283502514
+Kalite,0.08,Alpha_Inc,0.7086194163697042
+Kalite,0.08,Epsilon_Group,0.5036502515556716
+Kalite,0.08,Gamma_Co,0.3906704609772573
+Kalite,0.08,Beta_Supplies,0.5441561107383169
+Kalite,0.08,Delta_Logistics,0.12417124094863578
+Kalite,0.09,Alpha_Inc,0.7117865966265553
+Kalite,0.09,Epsilon_Group,0.5084170719295611
+Kalite,0.09,Gamma_Co,0.39493271141088343
+Kalite,0.09,Beta_Supplies,0.542541402688588
+Kalite,0.09,Delta_Logistics,0.1228215535470202
+Kalite,0.1,Alpha_Inc,0.7149537768834064
+Kalite,0.1,Epsilon_Group,0.5131838923034509
+Kalite,0.1,Gamma_Co,0.39919496184450964
+Kalite,0.1,Beta_Supplies,0.540926694638859
+Kalite,0.1,Delta_Logistics,0.1214718661454046
+Kalite,0.11,Alpha_Inc,0.7181209571402575
+Kalite,0.11,Epsilon_Group,0.5179507126773406
+Kalite,0.11,Gamma_Co,0.4034572122781358
+Kalite,0.11,Beta_Supplies,0.5393119865891299
+Kalite,0.11,Delta_Logistics,0.120122178743789
+Kalite,0.12,Alpha_Inc,0.7212881373971085
+Kalite,0.12,Epsilon_Group,0.5227175330512301
+Kalite,0.12,Gamma_Co,0.40771946271176196
+Kalite,0.12,Beta_Supplies,0.537697278539401
+Kalite,0.12,Delta_Logistics,0.11877249134217338
+Kalite,0.13,Alpha_Inc,0.7244553176539595
+Kalite,0.13,Epsilon_Group,0.5274843534251198
+Kalite,0.13,Gamma_Co,0.4119817131453881
+Kalite,0.13,Beta_Supplies,0.5360825704896719
+Kalite,0.13,Delta_Logistics,0.11742280394055779
+Kalite,0.14,Alpha_Inc,0.7276224979108106
+Kalite,0.14,Epsilon_Group,0.5322511737990094
+Kalite,0.14,Gamma_Co,0.4162439635790143
+Kalite,0.14,Beta_Supplies,0.5344678624399429
+Kalite,0.14,Delta_Logistics,0.11607311653894219
+Kalite,0.15,Alpha_Inc,0.7307896781676617
+Kalite,0.15,Epsilon_Group,0.5370179941728991
+Kalite,0.15,Gamma_Co,0.42050621401264043
+Kalite,0.15,Beta_Supplies,0.532853154390214
+Kalite,0.15,Delta_Logistics,0.11472342913732657
+Kalite,0.16,Alpha_Inc,0.7339568584245126
+Kalite,0.16,Epsilon_Group,0.5417848145467887
+Kalite,0.16,Gamma_Co,0.4247684644462666
+Kalite,0.16,Beta_Supplies,0.531238446340485
+Kalite,0.16,Delta_Logistics,0.11337374173571095
+Kalite,0.17,Alpha_Inc,0.7371240386813636
+Kalite,0.17,Epsilon_Group,0.5465516349206784
+Kalite,0.17,Gamma_Co,0.4290307148798927
+Kalite,0.17,Beta_Supplies,0.5296237382907559
+Kalite,0.17,Delta_Logistics,0.11202405433409535
+Kalite,0.18,Alpha_Inc,0.7402912189382147
+Kalite,0.18,Epsilon_Group,0.551318455294568
+Kalite,0.18,Gamma_Co,0.4332929653135188
+Kalite,0.18,Beta_Supplies,0.528009030241027
+Kalite,0.18,Delta_Logistics,0.11067436693247973
+Kalite,0.19,Alpha_Inc,0.7434583991950658
+Kalite,0.19,Epsilon_Group,0.5560852756684578
+Kalite,0.19,Gamma_Co,0.4375552157471451
+Kalite,0.19,Beta_Supplies,0.526394322191298
+Kalite,0.19,Delta_Logistics,0.10932467953086417
+Kalite,0.2,Alpha_Inc,0.7466255794519168
+Kalite,0.2,Epsilon_Group,0.5608520960423474
+Kalite,0.2,Gamma_Co,0.4418174661807712
+Kalite,0.2,Beta_Supplies,0.524779614141569
+Kalite,0.2,Delta_Logistics,0.10797499212924852
+Kalite,0.21,Alpha_Inc,0.7497927597087679
+Kalite,0.21,Epsilon_Group,0.5656189164162372
+Kalite,0.21,Gamma_Co,0.44607971661439744
+Kalite,0.21,Beta_Supplies,0.5231649060918401
+Kalite,0.21,Delta_Logistics,0.10662530472763294
+Kalite,0.22,Alpha_Inc,0.7529599399656188
+Kalite,0.22,Epsilon_Group,0.5703857367901266
+Kalite,0.22,Gamma_Co,0.45034196704802343
+Kalite,0.22,Beta_Supplies,0.521550198042111
+Kalite,0.22,Delta_Logistics,0.1052756173260173
+Kalite,0.23,Alpha_Inc,0.75612712022247
+Kalite,0.23,Epsilon_Group,0.5751525571640164
+Kalite,0.23,Gamma_Co,0.4546042174816497
+Kalite,0.23,Beta_Supplies,0.519935489992382
+Kalite,0.23,Delta_Logistics,0.10392592992440171
+Kalite,0.24,Alpha_Inc,0.7592943004793209
+Kalite,0.24,Epsilon_Group,0.5799193775379061
+Kalite,0.24,Gamma_Co,0.45886646791527586
+Kalite,0.24,Beta_Supplies,0.5183207819426531
+Kalite,0.24,Delta_Logistics,0.1025762425227861
+Kalite,0.25,Alpha_Inc,0.762461480736172
+Kalite,0.25,Epsilon_Group,0.5846861979117958
+Kalite,0.25,Gamma_Co,0.463128718348902
+Kalite,0.25,Beta_Supplies,0.5167060738929241
+Kalite,0.25,Delta_Logistics,0.10122655512117049
+Kalite,0.26,Alpha_Inc,0.7656286609930232
+Kalite,0.26,Epsilon_Group,0.5894530182856854
+Kalite,0.26,Gamma_Co,0.46739096878252817
+Kalite,0.26,Beta_Supplies,0.5150913658431951
+Kalite,0.26,Delta_Logistics,0.09987686771955488
+Kalite,0.27,Alpha_Inc,0.7687958412498741
+Kalite,0.27,Epsilon_Group,0.5942198386595751
+Kalite,0.27,Gamma_Co,0.47165321921615433
+Kalite,0.27,Beta_Supplies,0.5134766577934662
+Kalite,0.27,Delta_Logistics,0.09852718031793928
+Kalite,0.28,Alpha_Inc,0.7719630215067251
+Kalite,0.28,Epsilon_Group,0.5989866590334647
+Kalite,0.28,Gamma_Co,0.4759154696497805
+Kalite,0.28,Beta_Supplies,0.5118619497437371
+Kalite,0.28,Delta_Logistics,0.09717749291632367
+Kalite,0.29,Alpha_Inc,0.7751302017635762
+Kalite,0.29,Epsilon_Group,0.6037534794073542
+Kalite,0.29,Gamma_Co,0.48017772008340653
+Kalite,0.29,Beta_Supplies,0.5102472416940081
+Kalite,0.29,Delta_Logistics,0.09582780551470806
+Kalite,0.3,Alpha_Inc,0.7782973820204272
+Kalite,0.3,Epsilon_Group,0.608520299781244
+Kalite,0.3,Gamma_Co,0.48443997051703275
+Kalite,0.3,Beta_Supplies,0.5086325336442792
+Kalite,0.3,Delta_Logistics,0.09447811811309245
+Kalite,0.31,Alpha_Inc,0.7814645622772782
+Kalite,0.31,Epsilon_Group,0.6132871201551335
+Kalite,0.31,Gamma_Co,0.48870222095065885
+Kalite,0.31,Beta_Supplies,0.5070178255945501
+Kalite,0.31,Delta_Logistics,0.09312843071147685
+Kalite,0.32,Alpha_Inc,0.7846317425341294
+Kalite,0.32,Epsilon_Group,0.6180539405290233
+Kalite,0.32,Gamma_Co,0.4929644713842851
+Kalite,0.32,Beta_Supplies,0.5054031175448211
+Kalite,0.32,Delta_Logistics,0.09177874330986124
+Kalite,0.33,Alpha_Inc,0.7877989227909802
+Kalite,0.33,Epsilon_Group,0.6228207609029128
+Kalite,0.33,Gamma_Co,0.4972267218179112
+Kalite,0.33,Beta_Supplies,0.5037884094950921
+Kalite,0.33,Delta_Logistics,0.09042905590824563
+Kalite,0.34,Alpha_Inc,0.7909661030478314
+Kalite,0.34,Epsilon_Group,0.6275875812768027
+Kalite,0.34,Gamma_Co,0.5014889722515374
+Kalite,0.34,Beta_Supplies,0.5021737014453632
+Kalite,0.34,Delta_Logistics,0.08907936850663004
+Kalite,0.35,Alpha_Inc,0.7941332833046824
+Kalite,0.35,Epsilon_Group,0.6323544016506922
+Kalite,0.35,Gamma_Co,0.5057512226851635
+Kalite,0.35,Beta_Supplies,0.5005589933956341
+Kalite,0.35,Delta_Logistics,0.08772968110501442
+Kalite,0.36,Alpha_Inc,0.7973004635615334
+Kalite,0.36,Epsilon_Group,0.6371212220245819
+Kalite,0.36,Gamma_Co,0.5100134731187896
+Kalite,0.36,Beta_Supplies,0.4989442853459052
+Kalite,0.36,Delta_Logistics,0.08637999370339881
+Kalite,0.37,Alpha_Inc,0.8004676438183845
+Kalite,0.37,Epsilon_Group,0.6418880423984716
+Kalite,0.37,Gamma_Co,0.5142757235524159
+Kalite,0.37,Beta_Supplies,0.4973295772961762
+Kalite,0.37,Delta_Logistics,0.08503030630178321
+Kalite,0.38,Alpha_Inc,0.8036348240752356
+Kalite,0.38,Epsilon_Group,0.6466548627723612
+Kalite,0.38,Gamma_Co,0.5185379739860421
+Kalite,0.38,Beta_Supplies,0.49571486924644725
+Kalite,0.38,Delta_Logistics,0.0836806189001676
+Kalite,0.39,Alpha_Inc,0.8068020043320866
+Kalite,0.39,Epsilon_Group,0.6514216831462509
+Kalite,0.39,Gamma_Co,0.5228002244196682
+Kalite,0.39,Beta_Supplies,0.49410016119671823
+Kalite,0.39,Delta_Logistics,0.082330931498552
+Kalite,0.4,Alpha_Inc,0.8099691845889376
+Kalite,0.4,Epsilon_Group,0.6561885035201406
+Kalite,0.4,Gamma_Co,0.5270624748532944
+Kalite,0.4,Beta_Supplies,0.49248545314698927
+Kalite,0.4,Delta_Logistics,0.0809812440969364
+Kalite,0.41,Alpha_Inc,0.8131363648457888
+Kalite,0.41,Epsilon_Group,0.6609553238940302
+Kalite,0.41,Gamma_Co,0.5313247252869207
+Kalite,0.41,Beta_Supplies,0.4908707450972603
+Kalite,0.41,Delta_Logistics,0.07963155669532081
+Kalite,0.42,Alpha_Inc,0.8163035451026396
+Kalite,0.42,Epsilon_Group,0.6657221442679198
+Kalite,0.42,Gamma_Co,0.5355869757205466
+Kalite,0.42,Beta_Supplies,0.4892560370475313
+Kalite,0.42,Delta_Logistics,0.07828186929370518
+Kalite,0.43,Alpha_Inc,0.8194707253594908
+Kalite,0.43,Epsilon_Group,0.6704889646418096
+Kalite,0.43,Gamma_Co,0.5398492261541729
+Kalite,0.43,Beta_Supplies,0.4876413289978023
+Kalite,0.43,Delta_Logistics,0.07693218189208959
+Kalite,0.44,Alpha_Inc,0.8226379056163416
+Kalite,0.44,Epsilon_Group,0.6752557850156992
+Kalite,0.44,Gamma_Co,0.5441114765877989
+Kalite,0.44,Beta_Supplies,0.4860266209480733
+Kalite,0.44,Delta_Logistics,0.07558249449047397
+Kalite,0.45,Alpha_Inc,0.8258050858731929
+Kalite,0.45,Epsilon_Group,0.6800226053895889
+Kalite,0.45,Gamma_Co,0.5483737270214252
+Kalite,0.45,Beta_Supplies,0.4844119128983443
+Kalite,0.45,Delta_Logistics,0.07423280708885836
+Kalite,0.46,Alpha_Inc,0.8289722661300439
+Kalite,0.46,Epsilon_Group,0.6847894257634786
+Kalite,0.46,Gamma_Co,0.5526359774550513
+Kalite,0.46,Beta_Supplies,0.4827972048486153
+Kalite,0.46,Delta_Logistics,0.07288311968724275
+Kalite,0.47,Alpha_Inc,0.832139446386895
+Kalite,0.47,Epsilon_Group,0.6895562461373681
+Kalite,0.47,Gamma_Co,0.5568982278886774
+Kalite,0.47,Beta_Supplies,0.48118249679888625
+Kalite,0.47,Delta_Logistics,0.07153343228562714
+Kalite,0.48,Alpha_Inc,0.8353066266437459
+Kalite,0.48,Epsilon_Group,0.6943230665112579
+Kalite,0.48,Gamma_Co,0.5611604783223036
+Kalite,0.48,Beta_Supplies,0.47956778874915734
+Kalite,0.48,Delta_Logistics,0.07018374488401154
+Kalite,0.49,Alpha_Inc,0.8384738069005969
+Kalite,0.49,Epsilon_Group,0.6990898868851475
+Kalite,0.49,Gamma_Co,0.5654227287559297
+Kalite,0.49,Beta_Supplies,0.4779530806994283
+Kalite,0.49,Delta_Logistics,0.06883405748239593
+Kalite,0.5,Alpha_Inc,0.841640987157448
+Kalite,0.5,Epsilon_Group,0.7038567072590372
+Kalite,0.5,Gamma_Co,0.5696849791895559
+Kalite,0.5,Beta_Supplies,0.4763383726496993
+Kalite,0.5,Delta_Logistics,0.06748437008078031
+Kalite,0.51,Alpha_Inc,0.8448081674142992
+Kalite,0.51,Epsilon_Group,0.7086235276329269
+Kalite,0.51,Gamma_Co,0.5739472296231821
+Kalite,0.51,Beta_Supplies,0.47472366459997045
+Kalite,0.51,Delta_Logistics,0.06613468267916472
+Kalite,0.52,Alpha_Inc,0.8479753476711502
+Kalite,0.52,Epsilon_Group,0.7133903480068167
+Kalite,0.52,Gamma_Co,0.5782094800568083
+Kalite,0.52,Beta_Supplies,0.47310895655024143
+Kalite,0.52,Delta_Logistics,0.06478499527754912
+Kalite,0.53,Alpha_Inc,0.8511425279280013
+Kalite,0.53,Epsilon_Group,0.7181571683807062
+Kalite,0.53,Gamma_Co,0.5824717304904344
+Kalite,0.53,Beta_Supplies,0.47149424850051247
+Kalite,0.53,Delta_Logistics,0.0634353078759335
+Kalite,0.54,Alpha_Inc,0.8543097081848523
+Kalite,0.54,Epsilon_Group,0.7229239887545958
+Kalite,0.54,Gamma_Co,0.5867339809240606
+Kalite,0.54,Beta_Supplies,0.46987954045078345
+Kalite,0.54,Delta_Logistics,0.062085620474317905
+Kalite,0.55,Alpha_Inc,0.8574768884417032
+Kalite,0.55,Epsilon_Group,0.7276908091284854
+Kalite,0.55,Gamma_Co,0.5909962313576868
+Kalite,0.55,Beta_Supplies,0.46826483240105443
+Kalite,0.55,Delta_Logistics,0.06073593307270228
+Kalite,0.56,Alpha_Inc,0.8606440686985543
+Kalite,0.56,Epsilon_Group,0.7324576295023751
+Kalite,0.56,Gamma_Co,0.5952584817913128
+Kalite,0.56,Beta_Supplies,0.46665012435132536
+Kalite,0.56,Delta_Logistics,0.05938624567108668
+Kalite,0.57,Alpha_Inc,0.8638112489554053
+Kalite,0.57,Epsilon_Group,0.7372244498762648
+Kalite,0.57,Gamma_Co,0.5995207322249392
+Kalite,0.57,Beta_Supplies,0.4650354163015965
+Kalite,0.57,Delta_Logistics,0.05803655826947109
+Kalite,0.58,Alpha_Inc,0.8669784292122563
+Kalite,0.58,Epsilon_Group,0.7419912702501544
+Kalite,0.58,Gamma_Co,0.6037829826585652
+Kalite,0.58,Beta_Supplies,0.4634207082518675
+Kalite,0.58,Delta_Logistics,0.05668687086785549
+Kalite,0.59,Alpha_Inc,0.8701456094691074
+Kalite,0.59,Epsilon_Group,0.7467580906240441
+Kalite,0.59,Gamma_Co,0.6080452330921913
+Kalite,0.59,Beta_Supplies,0.46180600020213847
+Kalite,0.59,Delta_Logistics,0.055337183466239864
+Kalite,0.6,Alpha_Inc,0.8733127897259584
+Kalite,0.6,Epsilon_Group,0.7515249109979337
+Kalite,0.6,Gamma_Co,0.6123074835258174
+Kalite,0.6,Beta_Supplies,0.4601912921524095
+Kalite,0.6,Delta_Logistics,0.05398749606462426
+Kalite,0.61,Alpha_Inc,0.8764799699828094
+Kalite,0.61,Epsilon_Group,0.7562917313718234
+Kalite,0.61,Gamma_Co,0.6165697339594436
+Kalite,0.61,Beta_Supplies,0.45857658410268043
+Kalite,0.61,Delta_Logistics,0.05263780866300865
+Kalite,0.62,Alpha_Inc,0.8796471502396604
+Kalite,0.62,Epsilon_Group,0.761058551745713
+Kalite,0.62,Gamma_Co,0.6208319843930697
+Kalite,0.62,Beta_Supplies,0.4569618760529515
+Kalite,0.62,Delta_Logistics,0.05128812126139305
+Kalite,0.63,Alpha_Inc,0.8828143304965115
+Kalite,0.63,Epsilon_Group,0.7658253721196027
+Kalite,0.63,Gamma_Co,0.6250942348266959
+Kalite,0.63,Beta_Supplies,0.4553471680032225
+Kalite,0.63,Delta_Logistics,0.04993843385977744
+Kalite,0.64,Alpha_Inc,0.8859815107533625
+Kalite,0.64,Epsilon_Group,0.7705921924934924
+Kalite,0.64,Gamma_Co,0.6293564852603221
+Kalite,0.64,Beta_Supplies,0.4537324599534935
+Kalite,0.64,Delta_Logistics,0.04858874645816183
+Kalite,0.65,Alpha_Inc,0.8891486910102137
+Kalite,0.65,Epsilon_Group,0.7753590128673822
+Kalite,0.65,Gamma_Co,0.6336187356939483
+Kalite,0.65,Beta_Supplies,0.45211775190376463
+Kalite,0.65,Delta_Logistics,0.047239059056546226
+Kalite,0.66,Alpha_Inc,0.8923158712670646
+Kalite,0.66,Epsilon_Group,0.7801258332412716
+Kalite,0.66,Gamma_Co,0.6378809861275745
+Kalite,0.66,Beta_Supplies,0.4505030438540355
+Kalite,0.66,Delta_Logistics,0.045889371654930615
+Kalite,0.67,Alpha_Inc,0.8954830515239158
+Kalite,0.67,Epsilon_Group,0.7848926536151614
+Kalite,0.67,Gamma_Co,0.6421432365612006
+Kalite,0.67,Beta_Supplies,0.44888833580430665
+Kalite,0.67,Delta_Logistics,0.04453968425331501
+Kalite,0.68,Alpha_Inc,0.8986502317807668
+Kalite,0.68,Epsilon_Group,0.7896594739890509
+Kalite,0.68,Gamma_Co,0.6464054869948267
+Kalite,0.68,Beta_Supplies,0.4472736277545775
+Kalite,0.68,Delta_Logistics,0.0431899968516994
+Kalite,0.69,Alpha_Inc,0.9018174120376179
+Kalite,0.69,Epsilon_Group,0.7944262943629408
+Kalite,0.69,Gamma_Co,0.6506677374284529
+Kalite,0.69,Beta_Supplies,0.4456589197048486
+Kalite,0.69,Delta_Logistics,0.04184030945008382
+Kalite,0.7,Alpha_Inc,0.9049845922944688
+Kalite,0.7,Epsilon_Group,0.7991931147368303
+Kalite,0.7,Gamma_Co,0.6549299878620789
+Kalite,0.7,Beta_Supplies,0.4440442116551196
+Kalite,0.7,Delta_Logistics,0.0404906220484682
+Kalite,0.71,Alpha_Inc,0.90815177255132
+Kalite,0.71,Epsilon_Group,0.8039599351107201
+Kalite,0.71,Gamma_Co,0.6591922382957053
+Kalite,0.71,Beta_Supplies,0.44242950360539063
+Kalite,0.71,Delta_Logistics,0.0391409346468526
+Kalite,0.72,Alpha_Inc,0.9113189528081709
+Kalite,0.72,Epsilon_Group,0.8087267554846096
+Kalite,0.72,Gamma_Co,0.6634544887293312
+Kalite,0.72,Beta_Supplies,0.4408147955556616
+Kalite,0.72,Delta_Logistics,0.037791247245236984
+Kalite,0.73,Alpha_Inc,0.9144861330650218
+Kalite,0.73,Epsilon_Group,0.8134935758584992
+Kalite,0.73,Gamma_Co,0.6677167391629575
+Kalite,0.73,Beta_Supplies,0.4392000875059326
+Kalite,0.73,Delta_Logistics,0.03644155984362137
+Kalite,0.74,Alpha_Inc,0.9176533133218729
+Kalite,0.74,Epsilon_Group,0.8182603962323889
+Kalite,0.74,Gamma_Co,0.6719789895965836
+Kalite,0.74,Beta_Supplies,0.43758537945620357
+Kalite,0.74,Delta_Logistics,0.03509187244200577
+Kalite,0.75,Alpha_Inc,0.920820493578724
+Kalite,0.75,Epsilon_Group,0.8230272166062785
+Kalite,0.75,Gamma_Co,0.6762412400302098
+Kalite,0.75,Beta_Supplies,0.4359706714064746
+Kalite,0.75,Delta_Logistics,0.03374218504039016
+Kalite,0.76,Alpha_Inc,0.923987673835575
+Kalite,0.76,Epsilon_Group,0.8277940369801682
+Kalite,0.76,Gamma_Co,0.680503490463836
+Kalite,0.76,Beta_Supplies,0.43435596335674564
+Kalite,0.76,Delta_Logistics,0.03239249763877455
+Kalite,0.77,Alpha_Inc,0.9271548540924262
+Kalite,0.77,Epsilon_Group,0.8325608573540579
+Kalite,0.77,Gamma_Co,0.6847657408974621
+Kalite,0.77,Beta_Supplies,0.4327412553070167
+Kalite,0.77,Delta_Logistics,0.031042810237158946
+Kalite,0.78,Alpha_Inc,0.9303220343492772
+Kalite,0.78,Epsilon_Group,0.8373276777279477
+Kalite,0.78,Gamma_Co,0.6890279913310883
+Kalite,0.78,Beta_Supplies,0.4311265472572876
+Kalite,0.78,Delta_Logistics,0.02969312283554334
+Kalite,0.79,Alpha_Inc,0.9334892146061282
+Kalite,0.79,Epsilon_Group,0.8420944981018372
+Kalite,0.79,Gamma_Co,0.6932902417647144
+Kalite,0.79,Beta_Supplies,0.42951183920755864
+Kalite,0.79,Delta_Logistics,0.02834343543392773
+Kalite,0.8,Alpha_Inc,0.9366563948629792
+Kalite,0.8,Epsilon_Group,0.846861318475727
+Kalite,0.8,Gamma_Co,0.6975524921983407
+Kalite,0.8,Beta_Supplies,0.42789713115782974
+Kalite,0.8,Delta_Logistics,0.02699374803231213
+Kalite,0.81,Alpha_Inc,0.9398235751198302
+Kalite,0.81,Epsilon_Group,0.8516281388496165
+Kalite,0.81,Gamma_Co,0.7018147426319667
+Kalite,0.81,Beta_Supplies,0.42628242310810066
+Kalite,0.81,Delta_Logistics,0.025644060630696512
+Kalite,0.82,Alpha_Inc,0.9429907553766813
+Kalite,0.82,Epsilon_Group,0.8563949592235062
+Kalite,0.82,Gamma_Co,0.706076993065593
+Kalite,0.82,Beta_Supplies,0.42466771505837175
+Kalite,0.82,Delta_Logistics,0.024294373229080925
+Kalite,0.83,Alpha_Inc,0.9461579356335322
+Kalite,0.83,Epsilon_Group,0.8611617795973958
+Kalite,0.83,Gamma_Co,0.710339243499219
+Kalite,0.83,Beta_Supplies,0.42305300700864273
+Kalite,0.83,Delta_Logistics,0.022944685827465314
+Kalite,0.84,Alpha_Inc,0.9493251158903835
+Kalite,0.84,Epsilon_Group,0.8659285999712856
+Kalite,0.84,Gamma_Co,0.7146014939328453
+Kalite,0.84,Beta_Supplies,0.42143829895891377
+Kalite,0.84,Delta_Logistics,0.02159499842584971
+Kalite,0.85,Alpha_Inc,0.9524922961472344
+Kalite,0.85,Epsilon_Group,0.8706954203451751
+Kalite,0.85,Gamma_Co,0.7188637443664714
+Kalite,0.85,Beta_Supplies,0.41982359090918475
+Kalite,0.85,Delta_Logistics,0.0202453110242341
+Kalite,0.86,Alpha_Inc,0.9556594764040854
+Kalite,0.86,Epsilon_Group,0.8754622407190648
+Kalite,0.86,Gamma_Co,0.7231259948000975
+Kalite,0.86,Beta_Supplies,0.4182088828594558
+Kalite,0.86,Delta_Logistics,0.018895623622618492
+Kalite,0.87,Alpha_Inc,0.9588266566609365
+Kalite,0.87,Epsilon_Group,0.8802290610929545
+Kalite,0.87,Gamma_Co,0.7273882452337237
+Kalite,0.87,Beta_Supplies,0.41659417480972677
+Kalite,0.87,Delta_Logistics,0.017545936221002884
+Kalite,0.88,Alpha_Inc,0.9619938369177876
+Kalite,0.88,Epsilon_Group,0.8849958814668442
+Kalite,0.88,Gamma_Co,0.7316504956673499
+Kalite,0.88,Beta_Supplies,0.41497946675999775
+Kalite,0.88,Delta_Logistics,0.016196248819387277
+Kalite,0.89,Alpha_Inc,0.9651610171746385
+Kalite,0.89,Epsilon_Group,0.8897627018407338
+Kalite,0.89,Gamma_Co,0.735912746100976
+Kalite,0.89,Beta_Supplies,0.4133647587102688
+Kalite,0.89,Delta_Logistics,0.01484656141777167
+Kalite,0.9,Alpha_Inc,0.9683281974314896
+Kalite,0.9,Epsilon_Group,0.8945295222146236
+Kalite,0.9,Gamma_Co,0.7401749965346022
+Kalite,0.9,Beta_Supplies,0.4117500506605398
+Kalite,0.9,Delta_Logistics,0.013496874016156063
+Kalite,0.91,Alpha_Inc,0.9714953776883406
+Kalite,0.91,Epsilon_Group,0.8992963425885132
+Kalite,0.91,Gamma_Co,0.7444372469682283
+Kalite,0.91,Beta_Supplies,0.41013534261081086
+Kalite,0.91,Delta_Logistics,0.012147186614540454
+Kalite,0.92,Alpha_Inc,0.9746625579451917
+Kalite,0.92,Epsilon_Group,0.9040631629624027
+Kalite,0.92,Gamma_Co,0.7486994974018545
+Kalite,0.92,Beta_Supplies,0.40852063456108184
+Kalite,0.92,Delta_Logistics,0.010797499212924846
+Kalite,0.93,Alpha_Inc,0.9778297382020429
+Kalite,0.93,Epsilon_Group,0.9088299833362925
+Kalite,0.93,Gamma_Co,0.7529617478354808
+Kalite,0.93,Beta_Supplies,0.4069059265113529
+Kalite,0.93,Delta_Logistics,0.00944781181130924
+Kalite,0.94,Alpha_Inc,0.9809969184588938
+Kalite,0.94,Epsilon_Group,0.913596803710182
+Kalite,0.94,Gamma_Co,0.7572239982691067
+Kalite,0.94,Beta_Supplies,0.40529121846162386
+Kalite,0.94,Delta_Logistics,0.008098124409693645
+Kalite,0.95,Alpha_Inc,0.984164098715745
+Kalite,0.95,Epsilon_Group,0.9183636240840717
+Kalite,0.95,Gamma_Co,0.7614862487027331
+Kalite,0.95,Beta_Supplies,0.40367651041189495
+Kalite,0.95,Delta_Logistics,0.0067484370080780395
+Kalite,0.96,Alpha_Inc,0.9873312789725959
+Kalite,0.96,Epsilon_Group,0.9231304444579613
+Kalite,0.96,Gamma_Co,0.7657484991363591
+Kalite,0.96,Beta_Supplies,0.4020618023621659
+Kalite,0.96,Delta_Logistics,0.00539874960646243
+Kalite,0.97,Alpha_Inc,0.9904984592294468
+Kalite,0.97,Epsilon_Group,0.9278972648318511
+Kalite,0.97,Gamma_Co,0.7700107495699853
+Kalite,0.97,Beta_Supplies,0.4004470943124369
+Kalite,0.97,Delta_Logistics,0.004049062204846823
+Kalite,0.98,Alpha_Inc,0.9936656394862979
+Kalite,0.98,Epsilon_Group,0.9326640852057407
+Kalite,0.98,Gamma_Co,0.7742730000036114
+Kalite,0.98,Beta_Supplies,0.3988323862627079
+Kalite,0.98,Delta_Logistics,0.002699374803231215
+Kalite,0.99,Alpha_Inc,0.996832819743149
+Kalite,0.99,Epsilon_Group,0.9374309055796304
+Kalite,0.99,Gamma_Co,0.7785352504372376
+Kalite,0.99,Beta_Supplies,0.3972176782129789
+Kalite,0.99,Delta_Logistics,0.0013496874016156075
+Kalite,1.0,Alpha_Inc,1.0
+Kalite,1.0,Epsilon_Group,0.94219772595352
+Kalite,1.0,Gamma_Co,0.7827975008708637
+Kalite,1.0,Beta_Supplies,0.3956029701632499
+Kalite,1.0,Delta_Logistics,0.0
+Uygunluk,0.0,Alpha_Inc,0.8072473880371868
+Uygunluk,0.0,Epsilon_Group,0.6189262046419641
+Uygunluk,0.0,Gamma_Co,0.5157129680721202
+Uygunluk,0.0,Beta_Supplies,0.5022892916614616
+Uygunluk,0.0,Delta_Logistics,0.08928943652507385
+Uygunluk,0.01,Alpha_Inc,0.8079506024022429
+Uygunluk,0.01,Epsilon_Group,0.6227369425955445
+Uygunluk,0.01,Gamma_Co,0.5172972184177258
+Uygunluk,0.01,Beta_Supplies,0.5012323347788386
+Uygunluk,0.01,Delta_Logistics,0.08839654215982311
+Uygunluk,0.02,Alpha_Inc,0.8086538167672989
+Uygunluk,0.02,Epsilon_Group,0.6265476805491248
+Uygunluk,0.02,Gamma_Co,0.5188814687633314
+Uygunluk,0.02,Beta_Supplies,0.5001753778962154
+Uygunluk,0.02,Delta_Logistics,0.08750364779457237
+Uygunluk,0.03,Alpha_Inc,0.8093570311323549
+Uygunluk,0.03,Epsilon_Group,0.6303584185027051
+Uygunluk,0.03,Gamma_Co,0.5204657191089369
+Uygunluk,0.03,Beta_Supplies,0.4991184210135922
+Uygunluk,0.03,Delta_Logistics,0.08661075342932163
+Uygunluk,0.04,Alpha_Inc,0.810060245497411
+Uygunluk,0.04,Epsilon_Group,0.6341691564562856
+Uygunluk,0.04,Gamma_Co,0.5220499694545425
+Uygunluk,0.04,Beta_Supplies,0.4980614641309691
+Uygunluk,0.04,Delta_Logistics,0.0857178590640709
+Uygunluk,0.05,Alpha_Inc,0.8107634598624671
+Uygunluk,0.05,Epsilon_Group,0.637979894409866
+Uygunluk,0.05,Gamma_Co,0.523634219800148
+Uygunluk,0.05,Beta_Supplies,0.49700450724834594
+Uygunluk,0.05,Delta_Logistics,0.08482496469882014
+Uygunluk,0.06,Alpha_Inc,0.8114666742275229
+Uygunluk,0.06,Epsilon_Group,0.6417906323634461
+Uygunluk,0.06,Gamma_Co,0.5252184701457536
+Uygunluk,0.06,Beta_Supplies,0.4959475503657227
+Uygunluk,0.06,Delta_Logistics,0.0839320703335694
+Uygunluk,0.07,Alpha_Inc,0.812169888592579
+Uygunluk,0.07,Epsilon_Group,0.6456013703170267
+Uygunluk,0.07,Gamma_Co,0.5268027204913591
+Uygunluk,0.07,Beta_Supplies,0.49489059348309955
+Uygunluk,0.07,Delta_Logistics,0.08303917596831867
+Uygunluk,0.08,Alpha_Inc,0.812873102957635
+Uygunluk,0.08,Epsilon_Group,0.6494121082706069
+Uygunluk,0.08,Gamma_Co,0.5283869708369647
+Uygunluk,0.08,Beta_Supplies,0.49383363660047647
+Uygunluk,0.08,Delta_Logistics,0.08214628160306794
+Uygunluk,0.09,Alpha_Inc,0.8135763173226912
+Uygunluk,0.09,Epsilon_Group,0.6532228462241872
+Uygunluk,0.09,Gamma_Co,0.5299712211825703
+Uygunluk,0.09,Beta_Supplies,0.4927766797178533
+Uygunluk,0.09,Delta_Logistics,0.08125338723781719
+Uygunluk,0.1,Alpha_Inc,0.8142795316877472
+Uygunluk,0.1,Epsilon_Group,0.6570335841777677
+Uygunluk,0.1,Gamma_Co,0.5315554715281758
+Uygunluk,0.1,Beta_Supplies,0.49171972283523013
+Uygunluk,0.1,Delta_Logistics,0.08036049287256647
+Uygunluk,0.11,Alpha_Inc,0.8149827460528033
+Uygunluk,0.11,Epsilon_Group,0.6608443221313481
+Uygunluk,0.11,Gamma_Co,0.5331397218737816
+Uygunluk,0.11,Beta_Supplies,0.490662765952607
+Uygunluk,0.11,Delta_Logistics,0.07946759850731573
+Uygunluk,0.12,Alpha_Inc,0.8156859604178592
+Uygunluk,0.12,Epsilon_Group,0.6646550600849285
+Uygunluk,0.12,Gamma_Co,0.534723972219387
+Uygunluk,0.12,Beta_Supplies,0.4896058090699838
+Uygunluk,0.12,Delta_Logistics,0.07857470414206498
+Uygunluk,0.13,Alpha_Inc,0.8163891747829153
+Uygunluk,0.13,Epsilon_Group,0.6684657980385088
+Uygunluk,0.13,Gamma_Co,0.5363082225649927
+Uygunluk,0.13,Beta_Supplies,0.48854885218736066
+Uygunluk,0.13,Delta_Logistics,0.07768180977681424
+Uygunluk,0.14,Alpha_Inc,0.8170923891479713
+Uygunluk,0.14,Epsilon_Group,0.6722765359920891
+Uygunluk,0.14,Gamma_Co,0.5378924729105982
+Uygunluk,0.14,Beta_Supplies,0.4874918953047375
+Uygunluk,0.14,Delta_Logistics,0.07678891541156352
+Uygunluk,0.15,Alpha_Inc,0.8177956035130275
+Uygunluk,0.15,Epsilon_Group,0.6760872739456696
+Uygunluk,0.15,Gamma_Co,0.5394767232562038
+Uygunluk,0.15,Beta_Supplies,0.4864349384221143
+Uygunluk,0.15,Delta_Logistics,0.07589602104631277
+Uygunluk,0.16,Alpha_Inc,0.8184988178780835
+Uygunluk,0.16,Epsilon_Group,0.6798980118992499
+Uygunluk,0.16,Gamma_Co,0.5410609736018094
+Uygunluk,0.16,Beta_Supplies,0.4853779815394912
+Uygunluk,0.16,Delta_Logistics,0.07500312668106204
+Uygunluk,0.17,Alpha_Inc,0.8192020322431395
+Uygunluk,0.17,Epsilon_Group,0.6837087498528301
+Uygunluk,0.17,Gamma_Co,0.5426452239474148
+Uygunluk,0.17,Beta_Supplies,0.48432102465686794
+Uygunluk,0.17,Delta_Logistics,0.07411023231581129
+Uygunluk,0.18,Alpha_Inc,0.8199052466081955
+Uygunluk,0.18,Epsilon_Group,0.6875194878064106
+Uygunluk,0.18,Gamma_Co,0.5442294742930204
+Uygunluk,0.18,Beta_Supplies,0.48326406777424485
+Uygunluk,0.18,Delta_Logistics,0.07321733795056055
+Uygunluk,0.19,Alpha_Inc,0.8206084609732516
+Uygunluk,0.19,Epsilon_Group,0.6913302257599909
+Uygunluk,0.19,Gamma_Co,0.545813724638626
+Uygunluk,0.19,Beta_Supplies,0.4822071108916217
+Uygunluk,0.19,Delta_Logistics,0.07232444358530982
+Uygunluk,0.2,Alpha_Inc,0.8213116753383077
+Uygunluk,0.2,Epsilon_Group,0.6951409637135713
+Uygunluk,0.2,Gamma_Co,0.5473979749842316
+Uygunluk,0.2,Beta_Supplies,0.4811501540089985
+Uygunluk,0.2,Delta_Logistics,0.07143154922005908
+Uygunluk,0.21,Alpha_Inc,0.8220148897033637
+Uygunluk,0.21,Epsilon_Group,0.6989517016671516
+Uygunluk,0.21,Gamma_Co,0.5489822253298371
+Uygunluk,0.21,Beta_Supplies,0.4800931971263754
+Uygunluk,0.21,Delta_Logistics,0.07053865485480834
+Uygunluk,0.22,Alpha_Inc,0.8227181040684197
+Uygunluk,0.22,Epsilon_Group,0.702762439620732
+Uygunluk,0.22,Gamma_Co,0.5505664756754427
+Uygunluk,0.22,Beta_Supplies,0.47903624024375224
+Uygunluk,0.22,Delta_Logistics,0.0696457604895576
+Uygunluk,0.23,Alpha_Inc,0.8234213184334757
+Uygunluk,0.23,Epsilon_Group,0.7065731775743124
+Uygunluk,0.23,Gamma_Co,0.5521507260210483
+Uygunluk,0.23,Beta_Supplies,0.47797928336112905
+Uygunluk,0.23,Delta_Logistics,0.06875286612430687
+Uygunluk,0.24,Alpha_Inc,0.8241245327985318
+Uygunluk,0.24,Epsilon_Group,0.7103839155278928
+Uygunluk,0.24,Gamma_Co,0.5537349763666538
+Uygunluk,0.24,Beta_Supplies,0.4769223264785059
+Uygunluk,0.24,Delta_Logistics,0.06785997175905613
+Uygunluk,0.25,Alpha_Inc,0.8248277471635876
+Uygunluk,0.25,Epsilon_Group,0.714194653481473
+Uygunluk,0.25,Gamma_Co,0.5553192267122593
+Uygunluk,0.25,Beta_Supplies,0.47586536959588277
+Uygunluk,0.25,Delta_Logistics,0.06696707739380538
+Uygunluk,0.26,Alpha_Inc,0.8255309615286438
+Uygunluk,0.26,Epsilon_Group,0.7180053914350535
+Uygunluk,0.26,Gamma_Co,0.5569034770578649
+Uygunluk,0.26,Beta_Supplies,0.4748084127132596
+Uygunluk,0.26,Delta_Logistics,0.06607418302855464
+Uygunluk,0.27,Alpha_Inc,0.8262341758937
+Uygunluk,0.27,Epsilon_Group,0.7218161293886338
+Uygunluk,0.27,Gamma_Co,0.5584877274034705
+Uygunluk,0.27,Beta_Supplies,0.47375145583063644
+Uygunluk,0.27,Delta_Logistics,0.0651812886633039
+Uygunluk,0.28,Alpha_Inc,0.8269373902587559
+Uygunluk,0.28,Epsilon_Group,0.7256268673422142
+Uygunluk,0.28,Gamma_Co,0.5600719777490761
+Uygunluk,0.28,Beta_Supplies,0.4726944989480133
+Uygunluk,0.28,Delta_Logistics,0.06428839429805316
+Uygunluk,0.29,Alpha_Inc,0.8276406046238118
+Uygunluk,0.29,Epsilon_Group,0.7294376052957945
+Uygunluk,0.29,Gamma_Co,0.5616562280946816
+Uygunluk,0.29,Beta_Supplies,0.4716375420653901
+Uygunluk,0.29,Delta_Logistics,0.06339549993280243
+Uygunluk,0.3,Alpha_Inc,0.8283438189888679
+Uygunluk,0.3,Epsilon_Group,0.7332483432493748
+Uygunluk,0.3,Gamma_Co,0.5632404784402871
+Uygunluk,0.3,Beta_Supplies,0.4705805851827669
+Uygunluk,0.3,Delta_Logistics,0.06250260556755169
+Uygunluk,0.31,Alpha_Inc,0.8290470333539239
+Uygunluk,0.31,Epsilon_Group,0.7370590812029552
+Uygunluk,0.31,Gamma_Co,0.5648247287858927
+Uygunluk,0.31,Beta_Supplies,0.46952362830014377
+Uygunluk,0.31,Delta_Logistics,0.06160971120230095
+Uygunluk,0.32,Alpha_Inc,0.8297502477189801
+Uygunluk,0.32,Epsilon_Group,0.7408698191565355
+Uygunluk,0.32,Gamma_Co,0.5664089791314983
+Uygunluk,0.32,Beta_Supplies,0.46846667141752063
+Uygunluk,0.32,Delta_Logistics,0.060716816837050214
+Uygunluk,0.33,Alpha_Inc,0.830453462084036
+Uygunluk,0.33,Epsilon_Group,0.7446805571101158
+Uygunluk,0.33,Gamma_Co,0.5679932294771038
+Uygunluk,0.33,Beta_Supplies,0.46740971453489744
+Uygunluk,0.33,Delta_Logistics,0.05982392247179947
+Uygunluk,0.34,Alpha_Inc,0.8311566764490921
+Uygunluk,0.34,Epsilon_Group,0.7484912950636964
+Uygunluk,0.34,Gamma_Co,0.5695774798227095
+Uygunluk,0.34,Beta_Supplies,0.46635275765227435
+Uygunluk,0.34,Delta_Logistics,0.058931028106548725
+Uygunluk,0.35,Alpha_Inc,0.8318598908141481
+Uygunluk,0.35,Epsilon_Group,0.7523020330172767
+Uygunluk,0.35,Gamma_Co,0.5711617301683151
+Uygunluk,0.35,Beta_Supplies,0.46529580076965116
+Uygunluk,0.35,Delta_Logistics,0.058038133741298
+Uygunluk,0.36,Alpha_Inc,0.8325631051792044
+Uygunluk,0.36,Epsilon_Group,0.7561127709708572
+Uygunluk,0.36,Gamma_Co,0.5727459805139207
+Uygunluk,0.36,Beta_Supplies,0.4642388438870281
+Uygunluk,0.36,Delta_Logistics,0.05714523937604727
+Uygunluk,0.37,Alpha_Inc,0.8332663195442602
+Uygunluk,0.37,Epsilon_Group,0.7599235089244374
+Uygunluk,0.37,Gamma_Co,0.5743302308595262
+Uygunluk,0.37,Beta_Supplies,0.4631818870044048
+Uygunluk,0.37,Delta_Logistics,0.056252345010796526
+Uygunluk,0.38,Alpha_Inc,0.8339695339093163
+Uygunluk,0.38,Epsilon_Group,0.7637342468780177
+Uygunluk,0.38,Gamma_Co,0.5759144812051318
+Uygunluk,0.38,Beta_Supplies,0.4621249301217817
+Uygunluk,0.38,Delta_Logistics,0.05535945064554579
+Uygunluk,0.39,Alpha_Inc,0.8346727482743723
+Uygunluk,0.39,Epsilon_Group,0.767544984831598
+Uygunluk,0.39,Gamma_Co,0.5774987315507373
+Uygunluk,0.39,Beta_Supplies,0.4610679732391585
+Uygunluk,0.39,Delta_Logistics,0.05446655628029504
+Uygunluk,0.4,Alpha_Inc,0.8353759626394284
+Uygunluk,0.4,Epsilon_Group,0.7713557227851785
+Uygunluk,0.4,Gamma_Co,0.5790829818963429
+Uygunluk,0.4,Beta_Supplies,0.46001101635653535
+Uygunluk,0.4,Delta_Logistics,0.0535736619150443
+Uygunluk,0.41,Alpha_Inc,0.8360791770044844
+Uygunluk,0.41,Epsilon_Group,0.7751664607387588
+Uygunluk,0.41,Gamma_Co,0.5806672322419485
+Uygunluk,0.41,Beta_Supplies,0.4589540594739122
+Uygunluk,0.41,Delta_Logistics,0.052680767549793575
+Uygunluk,0.42,Alpha_Inc,0.8367823913695405
+Uygunluk,0.42,Epsilon_Group,0.7789771986923393
+Uygunluk,0.42,Gamma_Co,0.582251482587554
+Uygunluk,0.42,Beta_Supplies,0.4578971025912891
+Uygunluk,0.42,Delta_Logistics,0.05178787318454284
+Uygunluk,0.43,Alpha_Inc,0.8374856057345965
+Uygunluk,0.43,Epsilon_Group,0.7827879366459196
+Uygunluk,0.43,Gamma_Co,0.5838357329331596
+Uygunluk,0.43,Beta_Supplies,0.45684014570866593
+Uygunluk,0.43,Delta_Logistics,0.0508949788192921
+Uygunluk,0.44,Alpha_Inc,0.8381888200996526
+Uygunluk,0.44,Epsilon_Group,0.7865986745995
+Uygunluk,0.44,Gamma_Co,0.5854199832787652
+Uygunluk,0.44,Beta_Supplies,0.45578318882604274
+Uygunluk,0.44,Delta_Logistics,0.050002084454041355
+Uygunluk,0.45,Alpha_Inc,0.8388920344647086
+Uygunluk,0.45,Epsilon_Group,0.7904094125530803
+Uygunluk,0.45,Gamma_Co,0.5870042336243707
+Uygunluk,0.45,Beta_Supplies,0.4547262319434196
+Uygunluk,0.45,Delta_Logistics,0.04910919008879062
+Uygunluk,0.46,Alpha_Inc,0.8395952488297647
+Uygunluk,0.46,Epsilon_Group,0.7942201505066606
+Uygunluk,0.46,Gamma_Co,0.5885884839699763
+Uygunluk,0.46,Beta_Supplies,0.45366927506079646
+Uygunluk,0.46,Delta_Logistics,0.04821629572353988
+Uygunluk,0.47,Alpha_Inc,0.8402984631948206
+Uygunluk,0.47,Epsilon_Group,0.798030888460241
+Uygunluk,0.47,Gamma_Co,0.5901727343155818
+Uygunluk,0.47,Beta_Supplies,0.45261231817817327
+Uygunluk,0.47,Delta_Logistics,0.04732340135828914
+Uygunluk,0.48,Alpha_Inc,0.8410016775598768
+Uygunluk,0.48,Epsilon_Group,0.8018416264138213
+Uygunluk,0.48,Gamma_Co,0.5917569846611874
+Uygunluk,0.48,Beta_Supplies,0.4515553612955501
+Uygunluk,0.48,Delta_Logistics,0.0464305069930384
+Uygunluk,0.49,Alpha_Inc,0.8417048919249328
+Uygunluk,0.49,Epsilon_Group,0.8056523643674016
+Uygunluk,0.49,Gamma_Co,0.593341235006793
+Uygunluk,0.49,Beta_Supplies,0.450498404412927
+Uygunluk,0.49,Delta_Logistics,0.04553761262778766
+Uygunluk,0.5,Alpha_Inc,0.8424081062899887
+Uygunluk,0.5,Epsilon_Group,0.8094631023209821
+Uygunluk,0.5,Gamma_Co,0.5949254853523985
+Uygunluk,0.5,Beta_Supplies,0.44944144753030374
+Uygunluk,0.5,Delta_Logistics,0.04464471826253692
+Uygunluk,0.51,Alpha_Inc,0.8431113206550448
+Uygunluk,0.51,Epsilon_Group,0.8132738402745624
+Uygunluk,0.51,Gamma_Co,0.5965097356980041
+Uygunluk,0.51,Beta_Supplies,0.4483844906476806
+Uygunluk,0.51,Delta_Logistics,0.043751823897286185
+Uygunluk,0.52,Alpha_Inc,0.8438145350201008
+Uygunluk,0.52,Epsilon_Group,0.8170845782281428
+Uygunluk,0.52,Gamma_Co,0.5980939860436096
+Uygunluk,0.52,Beta_Supplies,0.4473275337650575
+Uygunluk,0.52,Delta_Logistics,0.04285892953203545
+Uygunluk,0.53,Alpha_Inc,0.8445177493851569
+Uygunluk,0.53,Epsilon_Group,0.8208953161817232
+Uygunluk,0.53,Gamma_Co,0.5996782363892152
+Uygunluk,0.53,Beta_Supplies,0.44627057688243427
+Uygunluk,0.53,Delta_Logistics,0.0419660351667847
+Uygunluk,0.54,Alpha_Inc,0.8452209637502129
+Uygunluk,0.54,Epsilon_Group,0.8247060541353035
+Uygunluk,0.54,Gamma_Co,0.6012624867348209
+Uygunluk,0.54,Beta_Supplies,0.4452136199998111
+Uygunluk,0.54,Delta_Logistics,0.041073140801533965
+Uygunluk,0.55,Alpha_Inc,0.8459241781152689
+Uygunluk,0.55,Epsilon_Group,0.8285167920888838
+Uygunluk,0.55,Gamma_Co,0.6028467370804264
+Uygunluk,0.55,Beta_Supplies,0.44415666311718804
+Uygunluk,0.55,Delta_Logistics,0.04018024643628323
+Uygunluk,0.56,Alpha_Inc,0.846627392480325
+Uygunluk,0.56,Epsilon_Group,0.8323275300424642
+Uygunluk,0.56,Gamma_Co,0.604430987426032
+Uygunluk,0.56,Beta_Supplies,0.44309970623456485
+Uygunluk,0.56,Delta_Logistics,0.03928735207103249
+Uygunluk,0.57,Alpha_Inc,0.8473306068453811
+Uygunluk,0.57,Epsilon_Group,0.8361382679960445
+Uygunluk,0.57,Gamma_Co,0.6060152377716375
+Uygunluk,0.57,Beta_Supplies,0.44204274935194166
+Uygunluk,0.57,Delta_Logistics,0.03839445770578176
+Uygunluk,0.58,Alpha_Inc,0.848033821210437
+Uygunluk,0.58,Epsilon_Group,0.8399490059496248
+Uygunluk,0.58,Gamma_Co,0.6075994881172431
+Uygunluk,0.58,Beta_Supplies,0.44098579246931846
+Uygunluk,0.58,Delta_Logistics,0.03750156334053102
+Uygunluk,0.59,Alpha_Inc,0.8487370355754931
+Uygunluk,0.59,Epsilon_Group,0.8437597439032053
+Uygunluk,0.59,Gamma_Co,0.6091837384628487
+Uygunluk,0.59,Beta_Supplies,0.4399288355866954
+Uygunluk,0.59,Delta_Logistics,0.03660866897528028
+Uygunluk,0.6,Alpha_Inc,0.8494402499405492
+Uygunluk,0.6,Epsilon_Group,0.8475704818567856
+Uygunluk,0.6,Gamma_Co,0.6107679888084542
+Uygunluk,0.6,Beta_Supplies,0.4388718787040722
+Uygunluk,0.6,Delta_Logistics,0.03571577461002954
+Uygunluk,0.61,Alpha_Inc,0.8501434643056052
+Uygunluk,0.61,Epsilon_Group,0.851381219810366
+Uygunluk,0.61,Gamma_Co,0.6123522391540598
+Uygunluk,0.61,Beta_Supplies,0.437814921821449
+Uygunluk,0.61,Delta_Logistics,0.0348228802447788
+Uygunluk,0.62,Alpha_Inc,0.8508466786706612
+Uygunluk,0.62,Epsilon_Group,0.8551919577639464
+Uygunluk,0.62,Gamma_Co,0.6139364894996654
+Uygunluk,0.62,Beta_Supplies,0.4367579649388259
+Uygunluk,0.62,Delta_Logistics,0.033929985879528064
+Uygunluk,0.63,Alpha_Inc,0.8515498930357173
+Uygunluk,0.63,Epsilon_Group,0.8590026957175267
+Uygunluk,0.63,Gamma_Co,0.6155207398452709
+Uygunluk,0.63,Beta_Supplies,0.4357010080562027
+Uygunluk,0.63,Delta_Logistics,0.03303709151427732
+Uygunluk,0.64,Alpha_Inc,0.8522531074007733
+Uygunluk,0.64,Epsilon_Group,0.8628134336711071
+Uygunluk,0.64,Gamma_Co,0.6171049901908765
+Uygunluk,0.64,Beta_Supplies,0.43464405117357957
+Uygunluk,0.64,Delta_Logistics,0.03214419714902658
+Uygunluk,0.65,Alpha_Inc,0.8529563217658294
+Uygunluk,0.65,Epsilon_Group,0.8666241716246874
+Uygunluk,0.65,Gamma_Co,0.6186892405364821
+Uygunluk,0.65,Beta_Supplies,0.4335870942909564
+Uygunluk,0.65,Delta_Logistics,0.031251302783775844
+Uygunluk,0.66,Alpha_Inc,0.8536595361308854
+Uygunluk,0.66,Epsilon_Group,0.8704349095782677
+Uygunluk,0.66,Gamma_Co,0.6202734908820876
+Uygunluk,0.66,Beta_Supplies,0.43253013740833324
+Uygunluk,0.66,Delta_Logistics,0.030358408418525107
+Uygunluk,0.67,Alpha_Inc,0.8543627504959415
+Uygunluk,0.67,Epsilon_Group,0.8742456475318482
+Uygunluk,0.67,Gamma_Co,0.6218577412276932
+Uygunluk,0.67,Beta_Supplies,0.4314731805257101
+Uygunluk,0.67,Delta_Logistics,0.029465514053274362
+Uygunluk,0.68,Alpha_Inc,0.8550659648609974
+Uygunluk,0.68,Epsilon_Group,0.8780563854854285
+Uygunluk,0.68,Gamma_Co,0.6234419915732987
+Uygunluk,0.68,Beta_Supplies,0.43041622364308696
+Uygunluk,0.68,Delta_Logistics,0.028572619688023625
+Uygunluk,0.69,Alpha_Inc,0.8557691792260536
+Uygunluk,0.69,Epsilon_Group,0.8818671234390089
+Uygunluk,0.69,Gamma_Co,0.6250262419189043
+Uygunluk,0.69,Beta_Supplies,0.42935926676046376
+Uygunluk,0.69,Delta_Logistics,0.0276797253227729
+Uygunluk,0.7,Alpha_Inc,0.8564723935911096
+Uygunluk,0.7,Epsilon_Group,0.8856778613925892
+Uygunluk,0.7,Gamma_Co,0.6266104922645099
+Uygunluk,0.7,Beta_Supplies,0.42830230987784057
+Uygunluk,0.7,Delta_Logistics,0.026786830957522156
+Uygunluk,0.71,Alpha_Inc,0.8571756079561655
+Uygunluk,0.71,Epsilon_Group,0.8894885993461696
+Uygunluk,0.71,Gamma_Co,0.6281947426101154
+Uygunluk,0.71,Beta_Supplies,0.4272453529952175
+Uygunluk,0.71,Delta_Logistics,0.02589393659227142
+Uygunluk,0.72,Alpha_Inc,0.8578788223212217
+Uygunluk,0.72,Epsilon_Group,0.89329933729975
+Uygunluk,0.72,Gamma_Co,0.629778992955721
+Uygunluk,0.72,Beta_Supplies,0.4261883961125943
+Uygunluk,0.72,Delta_Logistics,0.025001042227020678
+Uygunluk,0.73,Alpha_Inc,0.8585820366862777
+Uygunluk,0.73,Epsilon_Group,0.8971100752533303
+Uygunluk,0.73,Gamma_Co,0.6313632433013265
+Uygunluk,0.73,Beta_Supplies,0.4251314392299711
+Uygunluk,0.73,Delta_Logistics,0.02410814786176994
+Uygunluk,0.74,Alpha_Inc,0.8592852510513337
+Uygunluk,0.74,Epsilon_Group,0.9009208132069106
+Uygunluk,0.74,Gamma_Co,0.6329474936469321
+Uygunluk,0.74,Beta_Supplies,0.42407448234734796
+Uygunluk,0.74,Delta_Logistics,0.0232152534965192
+Uygunluk,0.75,Alpha_Inc,0.8599884654163897
+Uygunluk,0.75,Epsilon_Group,0.904731551160491
+Uygunluk,0.75,Gamma_Co,0.6345317439925378
+Uygunluk,0.75,Beta_Supplies,0.42301752546472476
+Uygunluk,0.75,Delta_Logistics,0.02232235913126846
+Uygunluk,0.76,Alpha_Inc,0.8606916797814458
+Uygunluk,0.76,Epsilon_Group,0.9085422891140714
+Uygunluk,0.76,Gamma_Co,0.6361159943381433
+Uygunluk,0.76,Beta_Supplies,0.4219605685821016
+Uygunluk,0.76,Delta_Logistics,0.021429464766017724
+Uygunluk,0.77,Alpha_Inc,0.8613948941465018
+Uygunluk,0.77,Epsilon_Group,0.9123530270676518
+Uygunluk,0.77,Gamma_Co,0.6377002446837489
+Uygunluk,0.77,Beta_Supplies,0.4209036116994785
+Uygunluk,0.77,Delta_Logistics,0.020536570400766983
+Uygunluk,0.78,Alpha_Inc,0.862098108511558
+Uygunluk,0.78,Epsilon_Group,0.9161637650212321
+Uygunluk,0.78,Gamma_Co,0.6392844950293544
+Uygunluk,0.78,Beta_Supplies,0.41984665481685535
+Uygunluk,0.78,Delta_Logistics,0.019643676035516245
+Uygunluk,0.79,Alpha_Inc,0.8628013228766138
+Uygunluk,0.79,Epsilon_Group,0.9199745029748125
+Uygunluk,0.79,Gamma_Co,0.64086874537496
+Uygunluk,0.79,Beta_Supplies,0.41878969793423215
+Uygunluk,0.79,Delta_Logistics,0.018750781670265504
+Uygunluk,0.8,Alpha_Inc,0.86350453724167
+Uygunluk,0.8,Epsilon_Group,0.9237852409283929
+Uygunluk,0.8,Gamma_Co,0.6424529957205656
+Uygunluk,0.8,Beta_Supplies,0.417732741051609
+Uygunluk,0.8,Delta_Logistics,0.017857887305014766
+Uygunluk,0.81,Alpha_Inc,0.8642077516067259
+Uygunluk,0.81,Epsilon_Group,0.9275959788819732
+Uygunluk,0.81,Gamma_Co,0.6440372460661711
+Uygunluk,0.81,Beta_Supplies,0.4166757841689859
+Uygunluk,0.81,Delta_Logistics,0.016964992939764025
+Uygunluk,0.82,Alpha_Inc,0.864910965971782
+Uygunluk,0.82,Epsilon_Group,0.9314067168355535
+Uygunluk,0.82,Gamma_Co,0.6456214964117767
+Uygunluk,0.82,Beta_Supplies,0.4156188272863627
+Uygunluk,0.82,Delta_Logistics,0.016072098574513298
+Uygunluk,0.83,Alpha_Inc,0.8656141803368381
+Uygunluk,0.83,Epsilon_Group,0.9352174547891339
+Uygunluk,0.83,Gamma_Co,0.6472057467573822
+Uygunluk,0.83,Beta_Supplies,0.41456187040373954
+Uygunluk,0.83,Delta_Logistics,0.015179204209262557
+Uygunluk,0.84,Alpha_Inc,0.8663173947018941
+Uygunluk,0.84,Epsilon_Group,0.9390281927427142
+Uygunluk,0.84,Gamma_Co,0.6487899971029878
+Uygunluk,0.84,Beta_Supplies,0.4135049135211164
+Uygunluk,0.84,Delta_Logistics,0.014286309844011818
+Uygunluk,0.85,Alpha_Inc,0.8670206090669501
+Uygunluk,0.85,Epsilon_Group,0.9428389306962947
+Uygunluk,0.85,Gamma_Co,0.6503742474485934
+Uygunluk,0.85,Beta_Supplies,0.41244795663849326
+Uygunluk,0.85,Delta_Logistics,0.013393415478761078
+Uygunluk,0.86,Alpha_Inc,0.8677238234320062
+Uygunluk,0.86,Epsilon_Group,0.946649668649875
+Uygunluk,0.86,Gamma_Co,0.6519584977941989
+Uygunluk,0.86,Beta_Supplies,0.41139099975587007
+Uygunluk,0.86,Delta_Logistics,0.012500521113510339
+Uygunluk,0.87,Alpha_Inc,0.8684270377970622
+Uygunluk,0.87,Epsilon_Group,0.9504604066034553
+Uygunluk,0.87,Gamma_Co,0.6535427481398045
+Uygunluk,0.87,Beta_Supplies,0.41033404287324693
+Uygunluk,0.87,Delta_Logistics,0.0116076267482596
+Uygunluk,0.88,Alpha_Inc,0.8691302521621183
+Uygunluk,0.88,Epsilon_Group,0.9542711445570357
+Uygunluk,0.88,Gamma_Co,0.6551269984854101
+Uygunluk,0.88,Beta_Supplies,0.4092770859906238
+Uygunluk,0.88,Delta_Logistics,0.010714732383008862
+Uygunluk,0.89,Alpha_Inc,0.8698334665271743
+Uygunluk,0.89,Epsilon_Group,0.9580818825106161
+Uygunluk,0.89,Gamma_Co,0.6567112488310156
+Uygunluk,0.89,Beta_Supplies,0.4082201291080006
+Uygunluk,0.89,Delta_Logistics,0.009821838017758122
+Uygunluk,0.9,Alpha_Inc,0.8705366808922304
+Uygunluk,0.9,Epsilon_Group,0.9618926204641964
+Uygunluk,0.9,Gamma_Co,0.6582954991766212
+Uygunluk,0.9,Beta_Supplies,0.40716317222537746
+Uygunluk,0.9,Delta_Logistics,0.008928943652507383
+Uygunluk,0.91,Alpha_Inc,0.8712398952572863
+Uygunluk,0.91,Epsilon_Group,0.9657033584177768
+Uygunluk,0.91,Gamma_Co,0.6598797495222268
+Uygunluk,0.91,Beta_Supplies,0.40610621534275426
+Uygunluk,0.91,Delta_Logistics,0.008036049287256644
+Uygunluk,0.92,Alpha_Inc,0.8719431096223424
+Uygunluk,0.92,Epsilon_Group,0.9695140963713571
+Uygunluk,0.92,Gamma_Co,0.6614639998678323
+Uygunluk,0.92,Beta_Supplies,0.40504925846013107
+Uygunluk,0.92,Delta_Logistics,0.007143154922005904
+Uygunluk,0.93,Alpha_Inc,0.8726463239873985
+Uygunluk,0.93,Epsilon_Group,0.9733248343249375
+Uygunluk,0.93,Gamma_Co,0.6630482502134378
+Uygunluk,0.93,Beta_Supplies,0.40399230157750793
+Uygunluk,0.93,Delta_Logistics,0.006250260556755165
+Uygunluk,0.94,Alpha_Inc,0.8733495383524544
+Uygunluk,0.94,Epsilon_Group,0.9771355722785178
+Uygunluk,0.94,Gamma_Co,0.6646325005590434
+Uygunluk,0.94,Beta_Supplies,0.4029353446948848
+Uygunluk,0.94,Delta_Logistics,0.005357366191504435
+Uygunluk,0.95,Alpha_Inc,0.8740527527175105
+Uygunluk,0.95,Epsilon_Group,0.9809463102320982
+Uygunluk,0.95,Gamma_Co,0.666216750904649
+Uygunluk,0.95,Beta_Supplies,0.40187838781226165
+Uygunluk,0.95,Delta_Logistics,0.004464471826253696
+Uygunluk,0.96,Alpha_Inc,0.8747559670825666
+Uygunluk,0.96,Epsilon_Group,0.9847570481856786
+Uygunluk,0.96,Gamma_Co,0.6678010012502547
+Uygunluk,0.96,Beta_Supplies,0.40082143092963846
+Uygunluk,0.96,Delta_Logistics,0.003571577461002957
+Uygunluk,0.97,Alpha_Inc,0.8754591814476226
+Uygunluk,0.97,Epsilon_Group,0.9885677861392589
+Uygunluk,0.97,Gamma_Co,0.6693852515958602
+Uygunluk,0.97,Beta_Supplies,0.3997644740470153
+Uygunluk,0.97,Delta_Logistics,0.0026786830957522176
+Uygunluk,0.98,Alpha_Inc,0.8761623958126786
+Uygunluk,0.98,Epsilon_Group,0.9923785240928392
+Uygunluk,0.98,Gamma_Co,0.6709695019414657
+Uygunluk,0.98,Beta_Supplies,0.3987075171643922
+Uygunluk,0.98,Delta_Logistics,0.0017857887305014785
+Uygunluk,0.99,Alpha_Inc,0.8768656101777347
+Uygunluk,0.99,Epsilon_Group,0.9961892620464197
+Uygunluk,0.99,Gamma_Co,0.6725537522870714
+Uygunluk,0.99,Beta_Supplies,0.397650560281769
+Uygunluk,0.99,Delta_Logistics,0.0008928943652507392
+Uygunluk,1.0,Alpha_Inc,0.8775688245427907
+Uygunluk,1.0,Epsilon_Group,1.0
+Uygunluk,1.0,Gamma_Co,0.6741380026326769
+Uygunluk,1.0,Beta_Supplies,0.39659360339914584
+Uygunluk,1.0,Delta_Logistics,0.0
