@@ -2,7 +2,7 @@
 
 A small decision-support tool that ranks five suppliers on price, delivery, quality and compliance, using 777 purchase orders. It includes an interactive app where you can change the weights and watch the ranking move.
 
-Course project, Supply Chain Management, Pamukkale University, Fall 2026. The app and charts are in Turkish.
+A project by Elifnur Kaya. The app and charts are in Turkish.
 
 ## How it works
 
